@@ -9,18 +9,18 @@ Määräaika: 11.10.
 Seuraavalla kontaktilla (12.10.) esitetään Sahariselle ryhmän muistio ja suunnitelmat. Hyväksynnän jälkeen siirtäminen *harjoitusdokumentaatioon*. (edited)
 
 ## Tehtävien Jako
-Niko Poutanen
+**Niko Poutanen**
 - Siirtää google drivesta dokumentin tiedot JAMK:in raportointipohjaan sekä siirtää dokumentit Office365 OneDriven pilveen jotta dokumenttia voidaan muokata suoraan WORD:issa/Onedrivessä. Sekä siirtää githubiin kaikki tärkeimmät dokumentit.
 
-Ville Pulkkinen
+**Ville Pulkkinen**
 - Tekee IP-suunnitelman verkkoon sekä suunnitelee verkon topologiaa.
 
-Joni Korpihalkola
+**Joni Korpihalkola**
 - Suunnitelee verkon palveluita DHCP/DNS/WWW/NTP/...jne
 
-Joonas Mankinen
+**Joonas Mankinen**
 - Piirtää verkon loogisen kuvan sekä dokumentoi IP-osositteet sekä verkon segmentit.
 
-Niko 
-Mikael Romanov 
+**Niko 2 (En muista sukunimee)**
+**Mikael Romanov **
 - Toteuttaa ensimmäisen version verkosta VBOXiin vaikka omalle läppärille tai koulun koneelle. Valmiit OVA templatet löytyy villeltä (WIN 7, Ubuntu 16, Lubuntu, Debian, PFSENSE, VYOS, KALI 2)
