@@ -21,7 +21,7 @@ Seuraavalla kontaktilla (12.10.) esitetään Sahariselle ryhmän muistio ja suun
 **Joonas Mankinen**
 - Piirtää verkon loogisen kuvan sekä dokumentoi IP-osositteet sekä verkon segmentit.
 
-**Niko 2 (En muista sukunimee)**
+**Niko 2 **
 -
 
 **Mikael Romanov **
