@@ -31,3 +31,13 @@ Harjoitusympäristössä valmiita Templateja on useista eri kääyttöjärjestel
 - Ubuntu 
 - Windows 7 
 - Centos 7
+
+## Topologia
+
+Topologia voidaan kuvat seuraavalla tavalla.
+
+Centos 7 (3) = DHCP, DNS, HTTP
+Vyos (4) = Core routers
+Pfsense (2) = Customer firewalls
+Lubuntu (2) = Client 1, Client 2
+Windows 7 (1) = Client 3 
