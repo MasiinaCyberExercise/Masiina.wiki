@@ -36,8 +36,9 @@ Harjoitusympäristössä valmiita Templateja on useista eri kääyttöjärjestel
 
 Topologia voidaan kuvat seuraavalla tavalla.
 
-Centos 7 (3) = DHCP, DNS, HTTP
-Vyos (4) = Core routers
-Pfsense (2) = Customer firewalls
-Lubuntu (2) = Client 1, Client 2
-Windows 7 (1) = Client 3 
+| Virtuaalikone | Määrä | Palvelut |
+| Centos 7 |(3) |  DHCP, DNS, HTTP | 
+| Vyos | (4) | Core routers | 
+| Pfsense | (2) | Customer firewalls | 
+| Lubuntu | (2) | Client 1, Client 2 | 
+| Windows 7 | (1) |  = Client 3 |
