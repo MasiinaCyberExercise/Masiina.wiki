@@ -1,9 +1,9 @@
 ## Verkon palvelut
 
 Harjoitusympäristöön rakennetaan seuraavat palvelut.
--DHCP
--DNS
--HTTP
+- DHCP
+- DNS
+- HTTP
 
 ## Reititys
 
