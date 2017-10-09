@@ -42,4 +42,4 @@ Topologia voidaan kuvat seuraavalla tavalla.
 | Vyos | (4) | Core routers | 
 | Pfsense | (2) | Customer firewalls | 
 | Lubuntu | (2) | Client 1, Client 2 | 
-| Windows 7 | (1) |  = Client 3 |
+| Windows 7 | (1) | Client 3 |
