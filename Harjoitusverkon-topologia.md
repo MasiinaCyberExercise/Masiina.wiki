@@ -37,6 +37,7 @@ Harjoitusympäristössä valmiita Templateja on useista eri kääyttöjärjestel
 Topologia voidaan kuvat seuraavalla tavalla.
 
 | Virtuaalikone | Määrä | Palvelut |
+| -------------  | ----- | ---------| 
 | Centos 7 |(3) |  DHCP, DNS, HTTP | 
 | Vyos | (4) | Core routers | 
 | Pfsense | (2) | Customer firewalls | 
