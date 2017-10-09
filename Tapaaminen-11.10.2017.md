@@ -21,5 +21,6 @@ Joni Korpihalkola
 Joonas Mankinen
 - Piirtää verkon loogisen kuvan sekä dokumentoi IP-osositteet sekä verkon segmentit.
 
+Niko 
 Mikael Romanov 
 - Toteuttaa ensimmäisen version verkosta VBOXiin vaikka omalle läppärille tai koulun koneelle. Valmiit OVA templatet löytyy villeltä (WIN 7, Ubuntu 16, Lubuntu, Debian, PFSENSE, VYOS, KALI 2)
