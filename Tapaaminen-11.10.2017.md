@@ -14,9 +14,12 @@ Niko Poutanen
 
 Ville Pulkkinen
 - Tekee IP-suunnitelman verkkoon sekä suunnitelee verkon topologiaa.
+
 Joni Korpihalkola
 - Suunnitelee verkon palveluita DHCP/DNS/WWW/NTP/...jne
+
 Joonas Mankinen
 - Piirtää verkon loogisen kuvan sekä dokumentoi IP-osositteet sekä verkon segmentit.
+
 Mikael Romanov 
 - Toteuttaa ensimmäisen version verkosta VBOXiin vaikka omalle läppärille tai koulun koneelle. Valmiit OVA templatet löytyy villeltä (WIN 7, Ubuntu 16, Lubuntu, Debian, PFSENSE, VYOS, KALI 2)
