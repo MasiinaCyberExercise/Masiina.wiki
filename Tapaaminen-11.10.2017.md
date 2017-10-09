@@ -22,5 +22,6 @@ Seuraavalla kontaktilla (12.10.) esitetään Sahariselle ryhmän muistio ja suun
 - Piirtää verkon loogisen kuvan sekä dokumentoi IP-osositteet sekä verkon segmentit.
 
 **Niko 2 (En muista sukunimee)**
+
 **Mikael Romanov **
 - Toteuttaa ensimmäisen version verkosta VBOXiin vaikka omalle läppärille tai koulun koneelle. Valmiit OVA templatet löytyy villeltä (WIN 7, Ubuntu 16, Lubuntu, Debian, PFSENSE, VYOS, KALI 2)
