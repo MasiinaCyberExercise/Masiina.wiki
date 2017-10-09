@@ -16,10 +16,10 @@ Seuraavalla kontaktilla (12.10.) esitetään Sahariselle ryhmän muistio ja suun
 - Tekee IP-suunnitelman verkkoon sekä suunnitelee verkon topologiaa.
 
 **Joni Korpihalkola**
-- Suunnitelee verkon palveluita DHCP/DNS/WWW/NTP/...jne
+- Suunnitelee verkon palveluita DHCP/DNS/WWW/NTP/.. sekä auttaa muita hommissa.
 
 **Joonas Mankinen**
-- Piirtää verkon loogisen kuvan sekä dokumentoi IP-osositteet sekä verkon segmentit.
+- Piirtää verkon loogisen kuvan sekä dokumentoi IP-osositteet sekä verkon segmentit. Käytetään Draw.IO tai Visio.
 
 **Niko 2**
 - tarvittavat CPU/RAM/HDD arviot
