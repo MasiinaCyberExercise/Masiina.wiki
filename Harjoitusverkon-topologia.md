@@ -41,8 +41,8 @@ Reititys tehdään 5 vyos reitittimen väliin käyttäen eBGP reititystä jolla 
 
 Harjoitusverkkoon suunnitellaan vain IPV4 osoitteistus. IP osoitteet otetaan 4 eri maasta jotka ovat kuvattuna topologiassamme. Alla IP-alueet eri maista mitkä valitsimme. 
 - Suomi 62.106.4.0 - 62.106.15.255
-- Ruotsi 213.142.5.224 - 213.142.5.255
-- Venäjä 194.154.64.0 - 194.154.64.255
+- Ruotsi 213.142.5.140 - 213.142.5.255
+- Venäjä 194.154.64.0 - 194.154.70.255
 - Puola 212.75.109.0 - 212.75.110.255
 
 ## Virtuaalikoneet
