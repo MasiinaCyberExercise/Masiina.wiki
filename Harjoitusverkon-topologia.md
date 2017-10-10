@@ -90,5 +90,6 @@ yhteensä 6400MB
 | Lubuntu NOGUI | 128 | 4 GB | 8 | 1024 |
 | PFsense | 512 | 4 GB | 1 | 512 |
 | Vyos | 256 | 4 GB | 5 | 1280 |
+| | | | | 6400 |
 
 
