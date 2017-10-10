@@ -76,8 +76,13 @@ Hissit Lubuntu 8 Kpl
 
 Palomuuri Pfsense
 - muistivaatimus 512MB
+- 2GB
 
-Julkiset palvelut DNS/DHCP/HTTP/NTP + Masiina HTTP + Masiina SNMP 6Kpl
+Centos 7 Julkiset palvelut DNS/DHCP/HTTP/NTP + Masiina HTTP + Masiina SNMP 6Kpl
 - muistivaatimus 512MB 
 
 yhteensä 6400MB 
+
+| Käyttöjärjestelmä | Muistivaatimus MB | HDD Vaatimus MB |
+|-------------------|----------------|--------------|
+| Centos 7 | 512 | 
