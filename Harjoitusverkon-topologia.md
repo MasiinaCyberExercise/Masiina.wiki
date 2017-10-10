@@ -86,9 +86,9 @@ yhteensä 6400MB
 | Käyttöjärjestelmä | Muistivaatimus MB | HDD Vaatimus MB | Määrä |
 |-------------------|----------------|--------------|-------------|
 | Centos 7 | 512 | 4 GB | 6 | 
-| Lubuntu | 512 | 4 GB | 
-| Lubuntu NOGUI | 128 | 4 GB |
-| PFsense | 512 | 4 GB |
-| Vyos | 256 | 4 GB | 5
-| Centos 7 | 512 | 4 GB |
+| Lubuntu | 512 | 4 GB | 1 | 
+| Lubuntu NOGUI | 128 | 4 GB | 8 | 
+| PFsense | 512 | 4 GB | 1 |
+| Vyos | 256 | 4 GB | 5 | 
+
 
