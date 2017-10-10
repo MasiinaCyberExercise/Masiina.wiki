@@ -62,11 +62,11 @@ Topologia voidaan kuvata seuraavalla tavalla.
 
 | Virtuaalikone | Määrä | Palvelut |
 | -------------  | ----- | ---------| 
-| Centos 7 |(3) |  DHCP, DNS, HTTP | 
-| Vyos | (4) | Core routers | 
-| Pfsense | (2) | Customer firewalls | 
-| Lubuntu | (2) | Client 1, Client 2 | 
-| Windows 7 | (1) | Client 3 |
+| Centos 7 | --|  DHCP, DNS, HTTP | 
+| Vyos | -- | Core routers | 
+| Pfsense | -- | Customer firewalls | 
+| Lubuntu | --  | Client 1, Client 2 | 
+| Windows 7 | -- | Client 3 |
 
 ## Rautaresurssit
 
