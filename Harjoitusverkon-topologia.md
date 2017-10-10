@@ -34,7 +34,8 @@ Tiedoston jakamine toteutetaan asentamalla [Samba](https://www.unixmen.com/insta
 
 ## Reititys
 
-Harjoitusverkossa on 4 reititintä joiden välinen reititys toteutetaan jollai dynaamisella reititysprotokollalla.
+Harjoitusverkossa on 5 reititintä joiden välinen reititys toteutetaan jollai dynaamisella reititysprotokollalla.
+Reititys tehdään 5 vyos reitittimen väliin käyttäen eBGP reititystä jolla mainostetaan reittejä toisille reitittimille.
 
 ## IP Suunnittelu
 
