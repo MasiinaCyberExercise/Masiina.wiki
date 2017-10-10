@@ -8,6 +8,8 @@ Harjoitusympäristöön rakennetaan seuraavat palvelut CentOS 7 virtuaalikoneese
 - Email
 - Tiedostonjakelu
 
+![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/Topology.PNG)
+
 ### DHCP
 
 DHCP Palvelu toteutetaan isc-dhcp deamonilla Centos 7 virtuaalikoneella. Julkisen verkon IP-osoitteita ei jaeta DHCP:llä vaan ne annettaan stattisesti. [Asennusohje](https://www.centos.org/docs/5/html/Deployment_Guide-en-US/s1-dhcp-configuring-server.html)
