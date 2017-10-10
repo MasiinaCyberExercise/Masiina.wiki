@@ -1,17 +1,36 @@
 ## Verkon palvelut
 
-Harjoitusympäristöön rakennetaan seuraavat palvelut.
+Harjoitusympäristöön rakennetaan seuraavat palvelut CentOS 7 virtuaalikoneeseen.
 - DHCP
 - DNS
 - HTTP
+- NTP
+- Email
+- Tiedostonjakelu
 
-DHCP
+### DHCP
 
-DHCP Palvelu toteutetaan isc-dhcp deamonilla Centos 7 virtuaalikoneella. Julkisen verkon IP-osoitteita ei jaeta DHCP:llä vaan ne annettaan stattisesti. 
+DHCP Palvelu toteutetaan isc-dhcp deamonilla Centos 7 virtuaalikoneella. Julkisen verkon IP-osoitteita ei jaeta DHCP:llä vaan ne annettaan stattisesti. [Asennusohje](https://www.centos.org/docs/5/html/Deployment_Guide-en-US/s1-dhcp-configuring-server.html)
 
-DNS
+### DNS
 
-DNS nimipalvelu toteutetaan bind9 palvelulla Centos 7 virtuaalikoneelle. 
+DNS nimipalvelu toteutetaan bind9 palvelulla Centos 7 virtuaalikoneelle. [Asennusohje](https://www.digitalocean.com/community/tutorials/how-to-configure-bind-as-a-private-network-dns-server-on-centos-7)
+
+### HTTP
+
+HTTP palvelu toteutetaan apachella, yritykselle luodaan pienet kotisivut.
+
+###  NTP
+
+CentOS:n voi asentaa myös aikapalvelun paketin NTP, jolla toteutetaan tietokoneen kellojen synkronointi. [Asennusohje](http://www.thegeekstuff.com/2014/06/linux-ntp-server-client/)
+
+### Email palvelu
+
+Emailin voi toteuttaa vaikka [Apache Jamesilla](http://james.apache.org/)
+
+### Tiedostonjakelu palvelu
+
+Tiedoston jakamine toteutetaan asentamalla [Samba](https://www.unixmen.com/install-configure-samba-server-centos-7/)
 
 ## Reititys
 
