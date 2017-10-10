@@ -53,7 +53,7 @@ Harjoitusympäristössä valmiita Templateja on useista eri kääyttöjärjestel
 
 ## Topologia
 
-Topologia voidaan kuvat seuraavalla tavalla.
+Topologia voidaan kuvata seuraavalla tavalla.
 
 | Virtuaalikone | Määrä | Palvelut |
 | -------------  | ----- | ---------| 
@@ -62,3 +62,22 @@ Topologia voidaan kuvat seuraavalla tavalla.
 | Pfsense | (2) | Customer firewalls | 
 | Lubuntu | (2) | Client 1, Client 2 | 
 | Windows 7 | (1) | Client 3 |
+
+## Rautaresurssit
+
+Vyos reititin 5 Kpl 
+- muistivaatimus 256MB
+
+Lubuntu työpöytä
+- muistivaatimus 512MB
+
+Hissit Lubuntu 8 Kpl
+- muistivaatimus 128MB
+
+Palomuuri Pfsense
+- muistivaatimus 512MB
+
+Julkiset palvelut DNS/DHCP/HTTP/NTP + Masiina HTTP + Masiina SNMP 6Kpl
+- muistivaatimus 512MB 
+
+yhteensä 6400MB 
