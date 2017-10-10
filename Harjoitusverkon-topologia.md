@@ -83,6 +83,12 @@ Centos 7 Julkiset palvelut DNS/DHCP/HTTP/NTP + Masiina HTTP + Masiina SNMP 6Kpl
 
 yhteensä 6400MB 
 
-| Käyttöjärjestelmä | Muistivaatimus MB | HDD Vaatimus MB |
-|-------------------|----------------|--------------|
-| Centos 7 | 512 | 
+| Käyttöjärjestelmä | Muistivaatimus MB | HDD Vaatimus MB | Määrä |
+|-------------------|----------------|--------------|-------------|
+| Centos 7 | 512 | 4 GB | 6 | 
+| Lubuntu | 512 | 4 GB | 
+| Lubuntu NOGUI | 128 | 4 GB |
+| PFsense | 512 | 4 GB |
+| Vyos | 256 | 4 GB | 5
+| Centos 7 | 512 | 4 GB |
+
