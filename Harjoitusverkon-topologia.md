@@ -8,6 +8,10 @@ Harjoitusympäristöön rakennetaan seuraavat palvelut CentOS 7 virtuaalikoneese
 - Email
 - Tiedostonjakelu
 
+## TOPOLOGIA
+Kuva on todella karkea mutta siinä on peruskomponentit
+Hissejä on 8 kappaletta eri puolilla verkkoa. Ajatuksena olisi että joka maassa oli muutama hissi jotka olisivat suoraan julkisessa verkossa kiinni. Masiinan toimipisteellä on SNMP/HVP(Hissien valvonta palvelin) sekä Työpiste valvojalle/työntekijälle. 
+
 ![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/Topology.PNG)
 
 ### DHCP
