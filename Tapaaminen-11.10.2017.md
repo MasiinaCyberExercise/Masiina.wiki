@@ -2,6 +2,8 @@
 
 11.10 Saimme IP suunnitelman valmiiksi ja topologia kuvan hyvään vaiheeseen. Joni oli myös jo tehnyt hisseille pythonilla scriptin joka lähettää hissin tietoa valvomoon. 
 
+Testiympäristön koko kiintolevyllä on 37,9GB
+
 Testasimme vähän CPU/RAM rasitusta kun koko ympäristön virtuaalikoneet ovat päällä samaan aikaan.
 
 ### SUOMI 
