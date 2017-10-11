@@ -51,6 +51,9 @@ Harjoitusverkkoon suunnitellaan vain IPV4 osoitteistus. IP osoitteet otetaan 4 e
 - Venäjä 194.154.64.0 - 194.154.70.255
 - Puola 212.75.109.0 - 212.75.110.255
 
+Alustava IP-suunnitelma runkoverkkoon ja asiakas reunoille.
+![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/ipt.PNG)
+
 ## Virtuaalikoneet
 
 Harjoitusympäristössä valmiita Templateja on useista eri kääyttöjärjestelmistä.
