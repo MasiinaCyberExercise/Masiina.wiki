@@ -77,7 +77,6 @@ Topologia voidaan kuvata seuraavalla tavalla.
 | Vyos | -- | Core routers | 
 | Pfsense | -- | Customer firewalls | 
 | Lubuntu | --  | Client 1, Client 2 | 
-| Windows 7 | -- | Client 3 |
 
 ## Rautaresurssit
 
