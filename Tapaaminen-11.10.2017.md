@@ -6,7 +6,7 @@ Testasimme vähän CPU/RAM rasitusta kun koko ympäristön virtuaalikoneet ovat 
 
 ![Suomi](https://github.com/MasiinaCyberExercise/Masiina/blob/master/fin.PNG)
 
-## VENÄJÄ
+### VENÄJÄ
 
 ![Venäjä](https://github.com/MasiinaCyberExercise/Masiina/blob/master/russia.PNG)
 
@@ -20,3 +20,10 @@ Testasimme vähän CPU/RAM rasitusta kun koko ympäristön virtuaalikoneet ovat 
 ### SUOMI-ISP 
 
 ![Suomi](https://github.com/MasiinaCyberExercise/Masiina/blob/master/isp.PNG)
+
+## Testausta 
+
+Kuvassa CPU ja RAM käyttö kun kaikille koneille on annettu käytettäväksi 1024MB muistia, sekä kalilla 2048MB.
+
+![CPU](https://github.com/MasiinaCyberExercise/Masiina/blob/master/performance.PNG)
+
