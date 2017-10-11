@@ -7,6 +7,7 @@
 Testiympäristön koko kiintolevyllä on 37,9GB
 
 Testasimme vähän CPU/RAM rasitusta kun koko ympäristön virtuaalikoneet ovat päällä samaan aikaan.
+Prototyypin ajamisessa käytettiin Virtualboxia hypervisorina. 
 
 ### SUOMI 
 
