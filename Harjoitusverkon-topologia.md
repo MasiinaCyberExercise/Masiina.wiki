@@ -1,3 +1,5 @@
+TODO: JOS Sahka hyväksyy suunnitelman niin mietitään verkon reititystä(OSPF?)
+
 ## Verkon palvelut
 
 Harjoitusympäristöön rakennetaan seuraavat palvelut CentOS 7 virtuaalikoneeseen.
@@ -41,7 +43,7 @@ Tiedoston jakamine toteutetaan asentamalla [Samba](https://www.unixmen.com/insta
 ## Reititys
 
 Harjoitusverkossa on 5 reititintä joiden välinen reititys toteutetaan jollai dynaamisella reititysprotokollalla.
-Reititys tehdään 5 vyos reitittimen väliin käyttäen eBGP reititystä jolla mainostetaan reittejä toisille reitittimille.
+Reititys tehdään 5 vyos reitittimen väliin.
 
 ## IP Suunnittelu
 
