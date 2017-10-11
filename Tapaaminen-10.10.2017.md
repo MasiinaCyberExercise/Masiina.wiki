@@ -6,6 +6,8 @@ Ryhmä laatii harjoitustekniset dokumenttiluonnokset
 - tarvittavat CPU/RAM/HDD arviot,
 - käytössä olevat rautaresurssit ryhmällä
 
+[CPU/RAM/HDD/TOPOLOGIA](https://github.com/MasiinaCyberExercise/Masiina/wiki/Harjoitusverkon-topologia)
+
 Kyseiset pitää olla dokumentoituna ryhmän *palaverimuistioon*. 
 Määräaika: 11.10.
 Seuraavalla kontaktilla (12.10.) esitetään Sahariselle ryhmän muistio ja suunnitelmat. Hyväksynnän jälkeen siirtäminen *harjoitusdokumentaatioon*. (edited)
