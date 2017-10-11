@@ -25,5 +25,5 @@ Testasimme vähän CPU/RAM rasitusta kun koko ympäristön virtuaalikoneet ovat 
 
 Kuvassa CPU ja RAM käyttö kun kaikille koneille on annettu käytettäväksi 1024MB muistia, sekä kalilla 2048MB.
 
-![CPU](https://github.com/MasiinaCyberExercise/Masiina/blob/master/performance.PNG)
+![CPU](https://github.com/MasiinaCyberExercise/Masiina/blob/master/perfomance.PNG)
 
