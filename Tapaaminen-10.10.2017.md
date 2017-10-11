@@ -1,4 +1,4 @@
-Kulutettu aika: 5h Kaikki 
+10.10.2017 Klo 12:00-16:30
 
 Etätehtävä 5: 
 Ryhmä laatii harjoitustekniset dokumenttiluonnokset 
