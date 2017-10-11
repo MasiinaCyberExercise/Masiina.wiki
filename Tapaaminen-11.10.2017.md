@@ -1,4 +1,4 @@
-Kulutettu aika 3h: kaikki 
+11.10.2017 Klo 14.30-17-30 = 3h
 
 ## Harjoitusympäristön suunnittelua ja speksaamista
 
