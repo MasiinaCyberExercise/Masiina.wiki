@@ -1,3 +1,5 @@
+Kulutettu aika: 5h Kaikki 
+
 Etätehtävä 5: 
 Ryhmä laatii harjoitustekniset dokumenttiluonnokset 
 - looginen kuva ympäristöstä, 
