@@ -1,4 +1,4 @@
-11.10.2017 Klo 14.30-17-30 = 3h
+11.10.2017 Klo 14.30-18:00 = 3,5h
 
 ## Harjoitusympäristön suunnittelua ja speksaamista
 
