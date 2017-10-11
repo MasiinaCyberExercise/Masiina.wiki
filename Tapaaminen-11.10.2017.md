@@ -1,5 +1,7 @@
 ## Harjoitusympäristön suunnittelua ja speksaamista
 
+11.10 Saimme IP suunnitelman valmiiksi ja topologia kuvan hyvään vaiheeseen. Joni oli myös jo tehnyt hisseille pythonilla scriptin joka lähettää hissin tietoa valvomoon. 
+
 Testasimme vähän CPU/RAM rasitusta kun koko ympäristön virtuaalikoneet ovat päällä samaan aikaan.
 
 ### SUOMI 
