@@ -52,7 +52,7 @@ Harjoitusverkkoon suunnitellaan vain IPV4 osoitteistus. IP osoitteet otetaan 4 e
 - Puola 212.75.109.0 - 212.75.110.255
 
 Alustava IP-suunnitelma runkoverkkoon ja asiakas reunoille.
-![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/ipt.PNG)
+![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/ips.PNG)
 
 ## Virtuaalikoneet
 
