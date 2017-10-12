@@ -9,6 +9,7 @@ Harjoitusympäristöön rakennetaan seuraavat palvelut CentOS 7 virtuaalikoneese
 - NTP
 - Email
 - Tiedostonjakelu
+- XPKI
 
 ## TOPOLOGIA
 Kuva on todella karkea mutta siinä on peruskomponentit
