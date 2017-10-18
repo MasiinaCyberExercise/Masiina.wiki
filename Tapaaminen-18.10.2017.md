@@ -6,8 +6,8 @@ Konffataan
 | Joni | NTP<br>Mailservu | 🌮<br>Kesken | 4h<br>??? | 4h |
 | Niko T | HTTP<br>Wordpress | 🌮<br>🌮 | 1.5h<br>1.5h | 3h |
 | Mikael | DNS<br>HTML<br>Hissien testaus | 🌮<br>Kesken<br>🌮  | 3h<br>30min<br>30min | 4h |
-| Niko P | Blue team tietoturvakontrollit | Kesken | ??? | ??? |
-| Joonas | Blue team tietoturvakontrollit | Kesken | ??? | ??? |
+| Niko P | BlueTeam<br>tietoturvakontrollit | Kesken | ??? | ??? |
+| Joonas | BlueTeam<br>tietoturvakontrollit | Kesken | ??? | ??? |
 
 ## NTP
 
