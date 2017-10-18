@@ -1,11 +1,11 @@
 Konffataan
 
 | Ukko | Tehtävä | Tila |
-| ---- | ------- | ---- |
-| Ville | Reititys<br>Testaus | Kesken<br>Kesken |
-| Joni | NTP<br>Mailservu | :clap:<br>Kesken |
-| Niko T | HTTP<br>Wordpress | :clap:<br>:clap: |
-| Mikael | DNS<br>Html<br>Hissien testaus | :clap:<br>Kesken<br>:clap: |
+| ---- | :-------: | :----: |
+| Ville | <ul><li>Reititys</li></ul><br><ul><li>Testaus</li></ul> | Kesken<br>Kesken |
+| Joni | <ul><li>NTP</li></ul><br><ul><li>Mailservu</li></ul> | 🌮<br>Kesken |
+| Niko T | <ul><li>HTTP</li></ul><br><ul><li>Wordpress</li></ul> | 🌮<br>🌮 |
+| Mikael | <ul><li>DNS</li></ul><br><ul><li>Html</li></ul><br><ul><li>Hissien testaus</li></ul> | 🌮<br>Kesken<br>🌮  |
 
 
 ## NTP
