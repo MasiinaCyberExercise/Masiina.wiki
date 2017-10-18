@@ -2,10 +2,10 @@ Konffataan
 
 | Ukko | Tehtävä | Tila | Kesto |
 | ---- | :-------: | :----: | :---: |
-| Ville | Reititys<br>Testaus | Kesken<br>Kesken | 5h |
-| Joni | NTP<br>Mailservu | 🌮<br>Kesken | 4h |
-| Niko T | HTTP<br>Wordpress | 🌮<br>🌮 | 3h |
-| Mikael | DNS<br>HTML<br>Hissien testaus | 🌮<br>Kesken<br>🌮  | 4h |
+| Ville | Reititys<br>Testaus | Kesken<br>Kesken | 5h<br>??? |
+| Joni | NTP<br>Mailservu | 🌮<br>Kesken | 4h<br>??? |
+| Niko T | HTTP<br>Wordpress | 🌮<br>🌮 | 1.5h<br>1.5h |
+| Mikael | DNS<br>HTML<br>Hissien testaus | 🌮<br>Kesken<br>🌮  | 3h<br>30min<br>30min |
 
 
 ## NTP
