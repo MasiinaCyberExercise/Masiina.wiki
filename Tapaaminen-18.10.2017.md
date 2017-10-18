@@ -2,6 +2,8 @@ Konffataan
 
 ## NTP
 
+Servun IP 62.106.8.2
+
 CentOS 7 koneelle asennettiin ntp paketti, ja /etc/ntp.conf tiedostoa muokattiin vastaavasti: 
 
 Restrictillä sallitaan kaikki topologiassa näkyvät verkot
