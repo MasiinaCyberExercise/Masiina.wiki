@@ -1,10 +1,10 @@
 Konffataan
-|----|-----------|
-|Ville|Reititys| 
-|Joni|NTP|
-|Niko T|HTTP|
-|Mikael|DNS|
-|------|--------|
+|Ukko|Tehtävä|Tila|
+|----|-------|----|
+|Ville|Reititys+Testaus|Kesken|
+|Joni|NTP|:clap:|
+|Niko T|HTTP+Wordpress|:clap:|
+|Mikael|DNS+Html+Hissien testaus|:clap:|
 ## NTP
 
 Servun IP 62.106.8.2
