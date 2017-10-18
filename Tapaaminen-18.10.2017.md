@@ -1,5 +1,10 @@
 Konffataan
-
+|----------------|
+|Ville|Reititys| 
+|Joni|NTP|
+|Niko T|HTTP|
+|Mikael|DNS|
+|----------------|
 ## NTP
 
 Servun IP 62.106.8.2
