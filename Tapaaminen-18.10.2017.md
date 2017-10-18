@@ -25,3 +25,5 @@ Aika haetaan centossin NTP-poolista, ja paikallista kelloa käytetään backuppi
 ## Hissien toiminta
 Hissi scripti toimii, hissit lähettävät dataa serverille ja serveri vastaanottaa sekä näyttää vastaanotetun datan.
 ![hissi](https://github.com/MasiinaCyberExercise/Masiina/blob/master/screenshots/hissien%20testaus.PNG)
+
+[VYOS Reitittimien konffit](https://github.com/MasiinaCyberExercise/Masiina/blob/master/vyos_konffit.txt)
