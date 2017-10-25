@@ -67,7 +67,8 @@ Reititinten isäntänimet:
 <li>SWEDEN-R4</li>
 <li>FINLAND-ISP-R5</li>
 </ul>
-### 6.4	FINLAND-R1 Konfiguraatio
+
+### 6.4 FINLAND-R1 Konfiguraatio
 Jokaiseen reitittimeen OSPF on konfiguroitu samalla tavalla mutta eri reitittimille on konfiguroitu mainostettavat verkot. Suomen reitittimelle(FINLAND-R1) on konfiguroitu mainostettavaksi verkot 62.106.5.0/24 sekä 62.106.6.0/24.
 
 Kuvio 3 R1-reitittimen OSPF konfiguraatio
@@ -75,3 +76,42 @@ Reitittimen jokaiseen rajapintaan on konfiguroitu eri aliverkot(Kuvio 4). Verkon
 
 ### 6.5	RUSSIA-R2 Konfiguraatio
 Venäjän reitittimelle(RUSSIA-R2) on konfiguroitu mainostettavaksi verkot 
+
+### 6.6 POLAND-R3 Konfiguraatio
+
+### 6.7	SWEDEN-R4 Konfiguraatio
+
+### 6.8	FINLAND-ISP-R5 Konfiguraatio
+FINLAND-ISP-R5 on ympäristössämme operaattori joka tarjoaa DNS, NTP, DHCP sekä HTTP palveluita.
+
+### 6.9 DNS
+
+### 6.10 NTP
+
+### 6.11 Web-palvelimet
+
+### 6.12 Tietoturva
+
+### 6.13 Yrityksen toimipiste
+Masiinan päätoimipiste sijaitsee ympäristössämme FINLAND-R1 reitittimen takana osoitteessa 62.106.4.2/24. Yrityksellä on oma palomuuri, http-palvelin sekä hissien valvontaan tarkoitettu palvelin jota verkonvalvonta seuraa(Kuvio 9)
+
+### 6.14
+
+### 6.13.1 Palomuuri
+Yrityksen palomuuriksi valittiin pfsense joka on ilmainen ja todella monipuolinen palomuuri mistä löytyy jo valmiiksi lähes kaikki tarvittava mitä palomuurilta odottaa.
+Rajapinnassa vtnet1 on masiinan kaikki työasemat aliverkossa 192.168.1.0/24 ja vtnet2 rajapinnassa on HTTP-palvelin sekä hissienvalvontapalvelin aliverkossa 192.168.2.0/24.
+
+Masiinan työasemat saavat IP-osoitteensa DHCP:ltä joka jakaa osoitteet väliltä 192.168.1.1 - 192.168.1.245(Kuvio 11) DHCP kertoo myös työasemille DNS-palvelimen osoitteen joka on runkoverkossamme osoitteessa 62.106.7.2.
+
+## 7 Viides pääluku (Johtopäätökset)
+Duis a quam non neque lobortis malesuada. Praesent euismod. Donec nulla augue, venenatis scelerisque, dapibus a, consequat at, leo. P
+
+## 8 Pohdinta
+Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Maecenas porttitor congue 
+
+## Lähteet
+Lisää tähän kohtaan opinnäytetyössäsi käytetyt lähteet aakkosjärjestykseen,  kaikki samaan listaan. Käytä raportointiohjeen mukaisia merkintöjä.
+Aatola, O. 2000. Yhteispalvelupisteen kehittäminen Lievestuoreella. Opinnäytetyö. Jyväskylän ammattikorkeakoulu, matkailu-, ravitsemis- ja talousala.
+Hakala, J. T. 2004. Opinnäyteopas ammattikorkeakouluille. Helsinki: Gaudeamus.
+Hirsjärvi, S., Remes, P. & Sajavaara, P. 2010. Tutki ja kirjoita. 15. – 16. p. Helsinki: Tammi.
+X
