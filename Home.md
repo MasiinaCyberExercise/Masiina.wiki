@@ -1,13 +1,12 @@
 # Kyberharjoitussuunnitelma
 ## Masiina IoT-hissivalmistaja
-<ul>
-Niko Poutanen
-Joni Korpihalkola
-Joonas Mankinen
-Ville Pulkkinen
-Mikael Romanov
-Niko Tamminen
-</ul>
+
+<ul>Niko Poutanen</ul>
+<ul>Joni Korpihalkola</ul>
+<ul>Joonas Mankinen</ul>
+<ul>Ville Pulkkinen</ul>
+<ul>Mikael Romanov</ul>
+<ul>Niko Tamminen</ul>
 
 <ul>
 Kyberharjoitussuunnitelma
