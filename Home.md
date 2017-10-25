@@ -1,29 +1,21 @@
 # Kyberharjoitussuunnitelma
 ## Masiina IoT-hissivalmistaja
-
+<ul>
 Niko Poutanen
-
 Joni Korpihalkola
-
 Joonas Mankinen
-
 Ville Pulkkinen
-
 Mikael Romanov
-
 Niko Tamminen
+</ul>
 
-
+<ul>
 Kyberharjoitussuunnitelma
-
 Lokakuu 2017
-
 Tekniikan ja liikenteen ala
-
 Insinööri (AMK), Tieto-ja viestintätekniikka
-
 Kyberturvallisuus
-
+</ul>
 
 ## 1 Johdanto
 
