@@ -8,6 +8,6 @@
 <li>Niko Poutanen</li>
 </ul>
 
-Teknisen dokumentin tekemistä ja VM-koneiden asetuksien säätöä
+Teknisen dokumentin tekemistä/muokkaamista ja VM-koneiden asetuksien säätöä (KAIKKI)
 
 Tapaamisen kesto 3h
