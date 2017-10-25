@@ -57,8 +57,7 @@ Harjoitusympäristömme on rakennettu Oraclen Virtualbox hypervisorin päälle. 
 Ympäristössämme on 19 virtuaalikonetta eri käyttöjärjestelmillä. Allaolevassa taulukossa on kuvattu virtuaalikoined eri roolit sekä rautaresurssit.
 
 | Virtuaalikone | Käyttö | RAM | HDD | Versio |
------------------------------------------------
-|:---:|:---:|:---:|:---:|
+| :---: | :---: | :---: | :---: |
 | Vyos | Reititin | 512MB | 2GB | |
 | Lubuntu | Työasema | 128MB | | |
 | Centos7 | HTTP/DNS | 512MB | | |
