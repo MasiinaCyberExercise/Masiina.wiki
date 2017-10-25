@@ -117,21 +117,14 @@ Harjoituksen kesto on maksimissaan 3 tuntia.
 ### 1.6 Harjoituksen osallistujat ja toiminnallisuudet
 Harjoitukseen osallistuu yrityksen asiakaspalvelu, valvomo, sekä IT-ylläpito. Jokaisesta edellämainitusta yksiköstä harjoitukseen osallistuu 2 henkilöä. Asiakaspalvelu hoitaa sisäistä viestintää ja ohjaa tapahtumia eteenpäin vastaavalle tiimille. IT-ylläpito vastaa myös tietoturvasta. 
 
+![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/kybersuunnittelu/hierarkia.JPG)
 
-Osasto
-IT-hallinto
-Valvomo
-IT-yksikön johtaja
-Asiakaspalvelu
-Rooli
-Tietoturvapällikkö
-Tilannekuva, alihankinta
-Tietohallinto päällikkö
-Ulkoinen viestintä
-
-| Osasto | IT-Hallinto | Valvomo | IT-yksikön johtaja | Asiakaspalvelu |
-| :----: | :---------: | :-----: | :----------------: | :------------: |
-| Rooli | Tietoturvapäällikkö | Tilannekuva, alihankinta | Tietohallinto päällikkö | Ulkoinen viestintä |
+| Osasto | Rooli |
+| :----: | :---------: |
+| IT-Hallinto | Tietoturvapäällikkö |
+| Valvomo | Tilannekuva, alihankinta |
+| IT-yksikön johtaja | Tietohallinto päällikkö |
+| Asiakaspalvelu | Ulkoinen viestintä |
 
 ## 2 Harjoituksen suunnittelu
 ### 2.1 Suunnittelun aikataulu
@@ -158,16 +151,16 @@ Hissit otetaan osaksi bottiverkkoa jolla voidaan suorittaa ddos palvelunestohyö
 Kilpaileva hissiyritys Moottori on vuodesta 2010 yrittänyt päästä hissimarkkinoille omilla edullisimmilla hisseillään. Moottori ei ole onnistunut tavoitteessaan ja yrityksen elinkaari on lähenemässä loppuaan, jos he eivät pysty kehittämään hisseistään parempia. Moottori on yrittänyt tehdä omista hisseistään yhtä hyviä kuin Masiinan hissit mutta he eivät ole siinä onnistuneet, koska Masiinan suurin markkinaetu on hissianturit, jonka lähettämä data on salaista. Tästä syystä Moottorin viimeisenä oljenkortena on saada tietoon Masiinan hissiantureiden toimintaperiaate ja niiden lähettämä data, ja sitä kautta saada omiin hisseihin vastaavia tai jopa parempia antureita, joiden avulla Moottori saavuttaa paremman markkina-arvon.  Moottori palkkaa hakkeriryhmän vakoilemaan ja kaappaamaan hissiantureiden lähettämää dataa, jota Moottorin IT-osasto voi tutkia ja näin kehittää omiin hisseihin vastaavia antureita ja parantaa hissien toimintaa kyseisellä osa-alueella.
 
 ### 4.1.2 Uhkatoimijat
-Uhkatoimijana kilpaileva yritys ja heidän palkkaama hakkeriryhmä.
--------------------------------------------UUTISLINKKEJÄ------------------------------------------------------
-Kilpaileva yritys haluaa vakoilla IoT laitteista tulevaa dataa. https://securityintelligence.com/will-internet-things-leveraged-ruin-companys-day-understanding-iot-security/
-Hakkeriryhmä haluaa haittaa yrityksen toimintaa tai haluaa injektoida haittaohjelman IoT-laitteisiin, jotta saa niistä botnetin, jolla DDoSSaa muita verkkoja (Mirai-bottiverkko) tai jumittaa laitteet kokonaan (BrickerBot)
-[viestintävirasto](ttps://www.viestintavirasto.fi/kyberturvallisuus/tietoturvanyt/2016/10/ttn201610181402.html)
-“Viime aikoina on uutisoitu historian suurimmista hajautetuista palvelunestohyökkäyksistä (DDoS), joissa hyökkäykseen käytetyn liikenteen volyymi on ollut jopa 660 Gbps ja 1 Tbps tasoilla. Nykytietojen mukaan hyökkäykset on toteutettu IoT-laitteista (mm. valvonta- ja turvakamerat, kotireitittimet, ym.) koostuvaa Mirai-bottiverkkoa hyväksikäyttämällä. Mirai-bottiverkko on maailmanlaajuinen ja saastuneita laitteita löytyy myös Suomesta. Arvioiden mukaan jopa sadat tuhannet laitteet ovat alttiita haittaohjelmalle. Viestintävirasto raportoi saamiensa havaintojen perusteella Suomesta löytyneet saastuneet laitteet eteenpäin teleoperaattoreille.”
-https://www.digitaltrends.com/computing/brickerbot-malware-targets-iot-with-pdos-attacks/
-“Now, a new piece of malware, dubbed BrickerBot, is in the wild and targeting IoT device running the open-source Linux operating system, as Readwrite reports.
-According to security firm Radware, whose honeypot was used to discover the malware, BrickerBot works in similar fashion to Mirai in that both programs attempt to leverage the tendency for users to neglect to change the factory default username and password combo that ships on IoT devices. The primary difference between the two is that while Mirai aims to take over and add them to botnets with the express purpose of conducting DDoS attacks, BrickerBot — as its name implies — simply wants to kill the devices instead. This kind of attack is called Permanent Denial of Service (PDoS), and it’s apparently becoming increasingly popular. Because they both rely on remote access into unsecured devices, both BrickerBot and Mirai can most easily be combatted by simply changing the default username and password and by turning off Telnet remote access wherever possible. Radware notes a few other highly technical responses to BrickerBot that technology staff can use but that are likely beyond the means of the typical smart home customer.”
-IoT uhkia tässä linkissä myös https://datafloq.com/read/internet-of-things-iot-security-privacy-safety/948
+Uhkatoimijana kilpaileva yritys ja heidän palkkaama hakkeriryhmä.<br>
+------------------------------------------------UUTISLINKKEJÄ-----------------------------------------------------------<br>
+Kilpaileva yritys haluaa vakoilla IoT laitteista tulevaa dataa.<br>[https://securityintelligence.com/will-internet-things-leveraged-ruin-companys-day-understanding-iot-security/](https://securityintelligence.com/will-internet-things-leveraged-ruin-companys-day-understanding-iot-security/)<br><br>
+Hakkeriryhmä haluaa haittaa yrityksen toimintaa tai haluaa injektoida haittaohjelman IoT-laitteisiin, jotta saa niistä botnetin, jolla DDoSSaa muita verkkoja (Mirai-bottiverkko) tai jumittaa laitteet kokonaan (BrickerBot)<br><br>
+[https://www.viestintavirasto.fi/kyberturvallisuus/tietoturvanyt/2016/10/ttn201610181402.html](https://www.viestintavirasto.fi/kyberturvallisuus/tietoturvanyt/2016/10/ttn201610181402.html)<br><br>
+“Viime aikoina on uutisoitu historian suurimmista hajautetuista palvelunestohyökkäyksistä (DDoS), joissa hyökkäykseen käytetyn liikenteen volyymi on ollut jopa 660 Gbps ja 1 Tbps tasoilla. Nykytietojen mukaan hyökkäykset on toteutettu IoT-laitteista (mm. valvonta- ja turvakamerat, kotireitittimet, ym.) koostuvaa Mirai-bottiverkkoa hyväksikäyttämällä. Mirai-bottiverkko on maailmanlaajuinen ja saastuneita laitteita löytyy myös Suomesta. Arvioiden mukaan jopa sadat tuhannet laitteet ovat alttiita haittaohjelmalle. Viestintävirasto raportoi saamiensa havaintojen perusteella Suomesta löytyneet saastuneet laitteet eteenpäin teleoperaattoreille.”<br><br>
+[https://www.digitaltrends.com/computing/brickerbot-malware-targets-iot-with-pdos-attacks/](https://www.digitaltrends.com/computing/brickerbot-malware-targets-iot-with-pdos-attacks/)<br><br>
+“Now, a new piece of malware, dubbed BrickerBot, is in the wild and targeting IoT device running the open-source Linux operating system, as [Readwrite reports](http://readwrite.com/2017/04/10/brickerbot-iot-devices-dl4/).<br><br>
+[According to security firm Radware](https://security.radware.com/ddos-threats-attacks/brickerbot-pdos-permanent-denial-of-service/), whose honeypot was used to discover the malware, BrickerBot works in similar fashion to Mirai in that both programs attempt to leverage the tendency for users to neglect to change the factory default username and password combo that ships on IoT devices. The primary difference between the two is that while Mirai aims to take over and add them to botnets with the express purpose of conducting DDoS attacks, BrickerBot — as its name implies — simply wants to kill the devices instead. This kind of attack is called Permanent Denial of Service (PDoS), and it’s apparently becoming increasingly popular. Because they both rely on remote access into unsecured devices, both BrickerBot and Mirai can most easily be combatted by simply changing the default username and password and by turning off Telnet remote access wherever possible. Radware notes a few other highly technical responses to BrickerBot that technology staff can use but that are likely beyond the means of the typical smart home customer.”<br><br>
+IoT uhkia tässä linkissä myös<br>[https://datafloq.com/read/internet-of-things-iot-security-privacy-safety/948](https://datafloq.com/read/internet-of-things-iot-security-privacy-safety/948)
 
 ### 4.1.3 Uhkatoimijoiden toimenpiteet
 Moottori: Hissiantureiden datan kaappaus palkkaamalla hakkeriryhmä
@@ -182,73 +175,19 @@ Lamauttamisen jälkeen Masiinan puhelimet rupeavat soimaan, kun epätyytyväiset
 
 ### 4.3 Pelisyötteet
 
-ID
-Otsikko
-Kuvaus
-Seuraus
-01
-Verkon skannaus
-Punainen tiimi skannaa yrityksen verkkoa ja etsii sieltä haavoittuvuuksia
-Skannausta ei huomata
-02
-Haittaohjelman injektio
-Punainen tiimi hyödyntää löytynyttä haavoittuvuutta ja laittaa haittaohjelman laitteisiin, jolla se myös vakoilee anturien dataa ja lähettää sen Moottorille
-Ei huomata
-03
-Hissien lamautus
-Hakkeriryhmä lamauttaa haittaohjelmalla hissit, esim. painorajaa muokkaamalla
-Asiakkaat soittavat asiakaspalveluun, että hissit eivät toimi. Tieto välitetään siniselle tiimille. 
-04 
-Huoltomiehet tutkivat hissejä
-Huoltomiehet saapuvat tutkimaan, mikä hisseissä on vialla.
-Huoltomiehet huomaavat, että hisseissä ei ole mekaanisesti mikään vikana, soittavat valvomoon, että vika on softassa. 
-05
-Hakkeriryhmän takinkääntö
-Hakkeriryhmä ilmoittaa julkisuuteen, että Moottori on palkannut heidät häiritsemään Masiinan hissejä
-Paskamyrsky sosiaalisessa mediassa, lakimiehet koputtaa Moottorin ovella.
+| ID | Otsikko | Kuvaus | Seuraus |
+| :--: | :--: | :--: | :--: |
+| 01 | Verkon skannaus | Punainen tiimi skannaa yrityksen<br> verkkoa ja etsii sieltä haavoittuvuuksia | Skannausta ei huomata |
+| 02 | Haittaohjelman injektio | Punainen tiimi hyödyntää löytynyttä<br> haavoittuvuutta ja laittaa haittaohjelman laitteisiin,<br> jolla se myös vakoilee anturien dataa ja lähettää sen Moottorille | Ei huomata |
+| 03 | Hissien lamautus | Hakkeriryhmä lamauttaa haittaohjelmalla<br> hissit, esim. painorajaa muokkaamalla | Asiakkaat soittavat asiakaspalveluun, että <br> hissit eivät toimi. Tieto välitetään siniselle tiimille. |
+| 04 | Huoltomiehet tutkivat hissejä | Huoltomiehet saapuvat tutkimaan, mikä hisseissä on vialla. | Huoltomiehet huomaavat, että hisseissä ei ole mekaanisesti<br> mikään vikana, soittavat valvomoon, että vika on softassa. |
+| 05 | Hakkeriryhmän takinkääntö | Hakkeriryhmä ilmoittaa julkisuuteen,<br> että Moottori on palkannut heidät häiritsemään Masiinan hissejä | Paskamyrsky sosiaalisessa mediassa,<br> lakimiehet koputtaa Moottorin ovella. |
+| - | - | - |
+| - | - | - |
+| - | - | - |
+| - | - | - |
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<br>
 Harjoitus alkaa (kello xx)
 Sininen tiimi tutustuu harjoitusympäristöön (kello xx - xx)
 Valkoinen tiimi antaa punaiselle tiimille tehtäväksi skannata Masiinan verkko (kello xx - xx)
