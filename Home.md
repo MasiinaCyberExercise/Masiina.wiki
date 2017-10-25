@@ -1,2 +1,76 @@
-## Masiina Wiki
+# Kyberharjoitussuunnitelma
+## Masiina IoT-hissivalmistaja
 
+Niko Poutanen
+Joni Korpihalkola
+Joonas Mankinen
+Ville Pulkkinen
+Mikael Romanov
+Niko Tamminen
+
+
+Kyberharjoitussuunnitelma
+Lokakuu 2017
+Tekniikan ja liikenteen ala
+Insinööri (AMK), Tieto-ja viestintätekniikka
+Kyberturvallisuus
+
+
+## 1 Johdanto
+
+## 2 Organisaatio
+### 2.1	Alalukuja joko ei ollenkaan tai vähintään kaksi yhden pääluvun alla
+###    2.1.1 Pää- ja alalukujen numeron jälkeen ei tule pistettä
+###    2.1.2 Tekstin otsikoinnissa korkeintaan kolme otsikkotasoa
+### 2.2	Neljännen pääluvun ensimmäinen alaluku
+### 2.3	Neljännen pääluvun toinen alaluku
+## 3 Harjoitusympäristö
+## 4 Yleiset vaatimukset harjoitusympäristölle
+### 4.1	Harjoitusympäriston pitää olla eristetty ja hallittavissa
+### 4.2	Ympäristön pitää olla etäkäytettävissä
+### 4.3	Ulkoverkon palveluiden pitää olla saatavilla
+### 4.4	Virtualisointitekniikoiden käyttäminen
+### 4.5	Verkkoliikenteen kuuntelu on mahdollista eri osissa verkkoa
+### 4.6	Teknisen ympäristön pitää olla modulaarinen
+### 4.7	Julkinen palveluntarjoajan runkoverkko 
+### 4.8	Julkiset DNS ja NTP palvelut
+### 4.9	Julkinen sertifikaatti tai PKI rakenne
+### 4.10	Kattava tarjonta julkisia verkkosivustoja
+## 5 Harjoituksen tekninen suunnittelu
+Harjoitusympäristöä suunniteltaessa on otettava huomioon harjoitukseen osallistujat, suunnitteluun varattu aika sekä itse resurssit harjoitusympäristön toteutukseen. Harjoitusympäristön vaatimuksista kerrotaan luvussa 4.
+### 5.1	IP-suunnittelu
+Harjoitusympäristön IP-osoitteistus tehdään kuten oikeassa ympäristössä. Ympäristössämme IP-osoitteet ovat asetettu maakohtaisesti. Osoitteet ovat jaettu RIPE NCC IP-tietokannan perusteella eri maiden välille. Esimerkiksi 62.106.5.0 verkko on varattu suomeen tier-3 operaattorille. Ympäristössä on 5 reititintä jotka ovat jaettu maakohtaisesti.
+IP osoitteet otetaan 4 eri maasta jotka ovat kuvattuna topologiassamme. Alla IP-alueet eri maista mitkä valitsimme.
+<ul> <li>Suomi 62.106.4.0 - 62.106.15.255</li><li>Ruotsi 213.142.5.140 - 213.142.5.255</li><li>Venäjä 194.154.64.0 - 194.154.70.255</li><li>Puola 212.75.109.0 - 212.75.110.255</li></ul>
+Taulukossa on kuvattu reitittimien rajapintojen osoitteet sekä minne kyseinen verkko on kytketty vastakkaisessa rajapinnassa.
+### 5.2	Harjoitusympäristön topologia
+Harjoitusympäristön topologia on rengasmainen(Kuvio 1) jossa kaikki reitittimet ovat kytketty renkaaksi. Rengas topologia ei ole redundanttisesti hyvä ratkaisu, sillä jos yksi reititin putoaa pois verkosta niin osa palveluista ei toimi.
+### 5.3	Verkon palvelut
+###  5.3.1 DNS
+DNS palvelu selvittää verkko-osoitteen nimeä vastaavan IP-osoitteen ja IP-osoitetta vastaavan verkko-osoitteen nimen.
+### 5.3.2 NTP
+NTP(Network Time Protocol) on palvelu joka tarjoaa kellonaikaa verkon yli. NTP on kriittinen osa tietoverkkoa.
+## 6 Harjoitusympäristön toteutus
+### 6.1	Virtuaaliympäristö
+Harjoitusympäristömme on rakennettu Oraclen Virtualbox hypervisorin päälle. Virtualbox on ilmainen hypervisor joka on yksinkertainen käyttää ja soveltuu usealle eri käyttöjärjestelmälle. Virtualboxista löytyy kaikki tarvittavat peruskomponetit virtualisointiin ja ympäristön pyörittämiseen(Kuvio 2)
+### 6.2 Virtuaalikoneet
+Ympäristössämme on 19 virtuaalikonetta eri käyttöjärjestelmillä. Allaolevassa taulukossa on kuvattu virtuaalikoined eri roolit sekä rautaresurssit.
+### 6.3 Reititys
+Ympäristön runkoverkon reititys on toteutettu Vyos virtuaalireitittimillä jotka pohjautuvat Debian linux käyttöjärjestelmään. Vyos reitittimen konfigurointi perustuu juniperin JUNOS käyttöjärjestelmään ja sen ansiosta reititin on todella helppo konfuguroida. 
+Ympäristön reititys on toteutettu OSPF(Open Shortest Path First) reitysprotokollalla joka mainostaa omat reititintä OSPF naapureillensa.
+Reititinten isäntänimet:
+<ul>
+<li>FINLAND-R1</li>
+<li>RUSSIA-R2</li>
+<li>POLAND-R3</li>
+<li>SWEDEN-R4</li>
+<li>FINLAND-ISP-R5</li>
+</ul>
+### 6.4	FINLAND-R1 Konfiguraatio
+Jokaiseen reitittimeen OSPF on konfiguroitu samalla tavalla mutta eri reitittimille on konfiguroitu mainostettavat verkot. Suomen reitittimelle(FINLAND-R1) on konfiguroitu mainostettavaksi verkot 62.106.5.0/24 sekä 62.106.6.0/24.
+
+Kuvio 3 R1-reitittimen OSPF konfiguraatio
+Reitittimen jokaiseen rajapintaan on konfiguroitu eri aliverkot(Kuvio 4). Verkon loogisesta kuvasta voidaan tarkistaa että osoitteet ja rajapinnat täsmäävät(Kuvio 5)
+
+### 6.5	RUSSIA-R2 Konfiguraatio
+Venäjän reitittimelle(RUSSIA-R2) on konfiguroitu mainostettavaksi verkot 
