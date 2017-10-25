@@ -58,11 +58,11 @@ Tekniikan ala<br>
 
 ## 1 Johdanto
 ### 1.1 Organisaatio
-Valitsimme ryhmällemme kuvitteellisen hissi-yrityksen jonka liiketoiminta perustuu hissien valmistamiseen ja myyntiin. Kyberharjoitus piti suunnitella siten, että IoT teknologia on osana palveluja. 
-Organisaatio, jolle kyberharjoitus suoritetaan, päätettiin hissejä valmistavaksi yritykseksi, joka hyödyntää IoT-laitteita hisseissä. Masiina on johtava hissivalmistaja kyseisten IoT-laitteiden ja ratkaisujen takia. Masiinan hissit lähettävät jatkuvasti dataa hissien toiminnasta, kunnosta ja ongelmatilanteista, joten hissien huoltaminen ja ylläpitäminen on helpompaa ja ongelmatilanteiden havaitseminen nopeampaa.
-Yrityksemme on kuvitteellinen hissivalmistaja “Masiina”. Yritys on globaali jonka palveluja on lähes jokaisessa maassa.  Yrityksen pääkonttori sijaitsee Jyväskylässä.
-Masiinan kaikki hissit ovat samassa tietoverkossa jonka kaikki data tallennetaan Masiinan konesaliin jossa sijaitsee myös yrityksen pilvipalvelut.
-Yrityksellä on oma IT-osasto, ja sillä on monta tuotantolaitosta, missä hissejä valmistetaan. Yrityksellä on talossa asiakaspalvelu, myyntiosasto ja oma huoltotiimi.
+Valitsimme ryhmällemme kuvitteellisen hissi-yrityksen jonka liiketoiminta perustuu hissien valmistamiseen ja myyntiin. Kyberharjoitus piti suunnitella siten, että IoT teknologia on osana palveluja.<br><br> 
+Organisaatio, jolle kyberharjoitus suoritetaan, päätettiin hissejä valmistavaksi yritykseksi, joka hyödyntää IoT-laitteita hisseissä. Masiina on johtava hissivalmistaja kyseisten IoT-laitteiden ja ratkaisujen takia. Masiinan hissit lähettävät jatkuvasti dataa hissien toiminnasta, kunnosta ja ongelmatilanteista, joten hissien huoltaminen ja ylläpitäminen on helpompaa ja ongelmatilanteiden havaitseminen nopeampaa.<br><br> 
+Yrityksemme on kuvitteellinen hissivalmistaja “Masiina”. Yritys on globaali jonka palveluja on lähes jokaisessa maassa.  Yrityksen pääkonttori sijaitsee Jyväskylässä.<br><br> 
+Masiinan kaikki hissit ovat samassa tietoverkossa jonka kaikki data tallennetaan Masiinan konesaliin jossa sijaitsee myös yrityksen pilvipalvelut.<br><br> 
+Yrityksellä on oma IT-osasto, ja sillä on monta tuotantolaitosta, missä hissejä valmistetaan. Yrityksellä on talossa asiakaspalvelu, myyntiosasto ja oma huoltotiimi.<br><br> 
 Yrityksellä on seuraavanlaisia yhteistyökumppaneita:
 
 <ul>
@@ -72,7 +72,7 @@ Yrityksellä on seuraavanlaisia yhteistyökumppaneita:
 <li>Antureiden, sensoreiden ja muiden IoT-laitteiden valmistajat (IT firma esim. IBM)</li>
 </ul>
 
-Mahdolliset uhkatilanteet voivat olla fyysisiä organisaation kohdistuvia uhkia tai loogisia tietoverkkoihin liittyviä uhkia. 
+Mahdolliset uhkatilanteet voivat olla fyysisiä organisaation kohdistuvia uhkia tai loogisia tietoverkkoihin liittyviä uhkia.<br><br> 
 Mahdollisia uhkatilanteita:
 <ul>
 <li>Palvelunestohyökkäykset</li>
@@ -84,8 +84,8 @@ Mahdollisia uhkatilanteita:
 </ul>
 
 ### 1.2 Tekniikka
-Hissien verkkoyhteys saadaan joltain paikalliselta operaattorilta xdsl, fttx ratkaisulla.
-Hisseissä olevat “IoT” laitteet ovat arm piirin päälle rakennettuja laitteita.
+Hissien verkkoyhteys saadaan joltain paikalliselta operaattorilta xdsl, fttx ratkaisulla.<br>
+Hisseissä olevat “IoT” laitteet ovat arm piirin päälle rakennettuja laitteita.<br>
 Hississä on useita eri antureita jotka mittaavat esimerkiksi lämpötilaa, hississä olevaa painoa, hätäpainikkeet, mikrofoni valvomoon, hissin nopeuden mittaus. Hissin voi myös pysäyttää etänä tiettyyn kerrokseen hätätapauksessa.
 
 ### 1.2.1 Konesali
@@ -99,19 +99,19 @@ Kaikki hissit ovat kytketty samaan MPLS-VPN verkkoon. IoT laitteet eivät ole su
 Masiinan hissien antureiden dataa valvotaan valvomossa. Ongelmatilanteen sattuessa valvomosta soitetaan huolto-osastolle, josta huoltomies lähtee kiinteistöön tarkistamaan hissin toimivuuden ja tarvittaessa suorittamaan toimenpiteitä. Huoltomies voi tarvittaessa soittaa kiinteistön vastaavalle talonmiehelle, ja kysyä lisätietoa ongelmasta. Esimerkiksi valvomoon tulee hissianturista tietoa, että hissi on otettu pois käytöstä vikatilanteen takia, huoltomies voi kysyä kiinteistön vastaavalta, että pitääkö tieto paikkansa vai onko hissin lähettämä data väärää.
 
 ### 1.2.4 Prosessit
-Yrityksessä käytetään ITIL-prosesseja tietoteknisten asioiden käsittelyssä. Hissin tietojen käsittelyssä käytetään ITILV3 Service operations osion alta Incident management prosessia joka kuvaa miten toimitaan vikatilanteessa, esimerkiksi jos hissiin ei saada yhteyttä. Incident management prosessissa voidaan käsitellä kaikki  vikatilanteet mukaan lukien asiakkaan ilmoittamat ja valvonnassa huomatut ongelmat. ITILV3 service operations prosesseissa on kuvattu myös muutoksenhallinta, mittaus, valvonta ja kontrolliprosessit.
+Yrityksessä käytetään ITIL-prosesseja tietoteknisten asioiden käsittelyssä. Hissin tietojen käsittelyssä käytetään ITILV3 Service operations osion alta Incident management prosessia joka kuvaa miten toimitaan vikatilanteessa, esimerkiksi jos hissiin ei saada yhteyttä. Incident management prosessissa voidaan käsitellä kaikki  vikatilanteet mukaan lukien asiakkaan ilmoittamat ja valvonnassa huomatut ongelmat. ITILV3 service operations prosesseissa on kuvattu myös muutoksenhallinta, mittaus, valvonta ja kontrolliprosessit.<br><br> 
 Prosessi käynnistyy kun incidentistä ilmoitetaan joko asiakaspalveluun tai se huomataan valvomossa. Asiasta luodaan tiketti jota voidaan täten liikutella eri tiimeille. Jos vikaa ei saada korjattua ensimmäisellä tasolla, se siirretään toiselle tasolle eli jollekkin asiantuntijatiimlle. Kun puhutaan kyberuhista niin asian tiimoilta voidaan käynnistää myös muita prosesseja tilanteen selvittämiseksi. 
 
 ### 1.3 Harjoituksen toiminta-ajatus ja käytettävä harjoitusmuoto
-Harjoituksessa on punainen, sininen ja valkoinen tiimi. Punainen tiimi suorittaa erilaisia teknisiä hyökkäyksiä organisaation verkkoon ja laitteisiin. Sinisen tiimin tehtävänä on havaita, kirjata ja torjua punaisen tiimin hyökkäykset. Valkoinen tiimi ohjaa harjoituksen kulkua, jotta harjoituksen tavoitteet saavutettaisiin. Tämä tapahtuu syötteillä, esimerkiksi lähettämällä sähköposteja tai keksimällä uutisartikkeleita, jotka vaikuttavat pelin tilaan. 
+Harjoituksessa on punainen, sininen ja valkoinen tiimi. Punainen tiimi suorittaa erilaisia teknisiä hyökkäyksiä organisaation verkkoon ja laitteisiin. Sinisen tiimin tehtävänä on havaita, kirjata ja torjua punaisen tiimin hyökkäykset. Valkoinen tiimi ohjaa harjoituksen kulkua, jotta harjoituksen tavoitteet saavutettaisiin. Tämä tapahtuu syötteillä, esimerkiksi lähettämällä sähköposteja tai keksimällä uutisartikkeleita, jotka vaikuttavat pelin tilaan.<br><br>  
 Harjoituksen toiminta-ajatuksena on ennestään päätetyn kyberuhan demoaminen ja henkilöstön valmiuden ja toiminnan testaaminen. Tarkoituksena on myös, että henkilöstö oppisi mahdollisista harjoituksen aikana suoritetuista virheistä tai nykyisen tietoturvajärjestelmän puutteista, ja osaisi sitten korjata ne normaaliin työarkeen palatessa.  
 
 ### 1.4 Harjoituksen tavoitteet
-Tavoitteena vahvistaa yrityksen tietoturvaa ja parantaa toimintamallia kyberhyökkäyksen sattuessa. Oppia kuinka tunnistaa ja ehkäistä hyökkäyksiä, miten toivutaan hyökkäyksistä ja kuinka yrityksen toiminnan jatkuminen taataan hyökkäyksen alla (kuinka kauan servut alhaalla DDoSin takia esim). Tilanteiden laskelmointi, haittakohtien tarkastelu ja paikkaaminen. 
+Tavoitteena vahvistaa yrityksen tietoturvaa ja parantaa toimintamallia kyberhyökkäyksen sattuessa. Oppia kuinka tunnistaa ja ehkäistä hyökkäyksiä, miten toivutaan hyökkäyksistä ja kuinka yrityksen toiminnan jatkuminen taataan hyökkäyksen alla (kuinka kauan servut alhaalla DDoSin takia esim). Tilanteiden laskelmointi, haittakohtien tarkastelu ja paikkaaminen.<br><br> 
 Harjoituksen tavoitteena on lisätä organisaation valmiutta ja kykyjä kyberuhkan sattuessa. Kehitetään toimintatapoja, jaetaan tärkeitä työtehtäviä ja -rooleja ja varmistutaan siitä, että oikeat henkilöt hoitavat yrityksen turvallisuutta. Harjoituksen jälkeen käydään läpi ongelmakohdat ja kehityksen kohteet, joita kehitetään koulutuksilla ja harjoituksilla.
  
 ### 1.5 Rajaukset
-Yksi organisaatio, ja keskitytään vain hisseistä löytyviin IoT-laitteisiin ja dataan, jota ko. laitteet lähettää, varastoi tai välittää.
+Yksi organisaatio, ja keskitytään vain hisseistä löytyviin IoT-laitteisiin ja dataan, jota ko. laitteet lähettää, varastoi tai välittää.<br><br> 
 Harjoituksen kesto on maksimissaan 3 tuntia.
 
 ### 1.6 Harjoituksen osallistujat ja toiminnallisuudet
@@ -129,22 +129,28 @@ Harjoitukseen osallistuu yrityksen asiakaspalvelu, valvomo, sekä IT-ylläpito. 
 ## 2 Harjoituksen suunnittelu
 ### 2.1 Suunnittelun aikataulu
 ### 2.2 Suunnitteluryhmän tehtävä
-Suunnitteluryhmän tehtävänä on suunnitella yritykselle sopiva kyberharjoitus, ja määritellä harjoitukselle tavoitteet, jotka harjoituksen aikana on saavutettava. Tehtävänä on myös keksiä harjoitukseen syötteitä, esimerkiksi antamalla punaiselle tiimille hyökkäyskohde, jolla testataan sinisen tiimin havaitsemiskykyä ja puolustusvalmiutta. Syötteiden tulisi olla realistisia ja ottaa huomioon sinisen tiimin koulutustaso. Tällöin sininen tiimi saa uskottavan kuvan tilanteesta, ja myös oppii miten harjoituksen skenaariota voisi soveltaa työelämän tilanteisiin. 
+Suunnitteluryhmän tehtävänä on suunnitella yritykselle sopiva kyberharjoitus, ja määritellä harjoitukselle tavoitteet, jotka harjoituksen aikana on saavutettava. Tehtävänä on myös keksiä harjoitukseen syötteitä, esimerkiksi antamalla punaiselle tiimille hyökkäyskohde, jolla testataan sinisen tiimin havaitsemiskykyä ja puolustusvalmiutta. Syötteiden tulisi olla realistisia ja ottaa huomioon sinisen tiimin koulutustaso. Tällöin sininen tiimi saa uskottavan kuvan tilanteesta, ja myös oppii miten harjoituksen skenaariota voisi soveltaa työelämän tilanteisiin.<br><br>
 Suunnittelussa pitää ottaa huomioon, miten yrityksen henkilöstö jaetaan eri joukkueisiin, miten harjoitusympäristö rakennetaan ja mitä kalustoa harjoituksen toteuttamiseen pitäisi saada. Suunnittelijoiden pitää myös informoida yrityksen johtoa siitä, miten harjoitus saattaa vaikuttaa yrityksen toimintaan. Jos esimerkiksi käytetään yrityksen yksityisiä verkkoja, harjoituksen käyttämä verkko ja yrityksen käytössä oleva verkko tulisi erottaa toisistaan. 
 
 ### 2.3 Suunnitteluryhmän kokoonpano
-Suunnitteluryhmä:
-Joni Korpihalkola, Joonas Mankinen, Niko Poutanen, Ville Pulkkinen, Mikael Romanov ja Niko Tamminen
-
+Suunnitteluryhmä:<br>
+<ul>
+<li>Joni Korpihalkola</li>
+<li>Joonas Mankinen</li>
+<li>Niko Poutanen</li>
+<li>Ville Pulkkinen</li>
+<li>Mikael Romanov</li>
+<li>Niko Tamminen</li>
+</ul>
 ## 3 Harjoituksen ajankohta
 Harjoitus järjestetään 2018 vuoden keväällä.
 
 ## 4 Harjoituksen toteutus
 ### 4.1 Skenaario
-Tilanne: Hissiantureiden tietoja yritetään manipuloida ja hissejä hallita mielivaltaisesti etäisesti. Esim. Masiinan hisseissä on lämpötila-anturit, jos lämpötila liian kuuma, hissi otetaan pois käytöstä. Hyökkääjä manipuloi lämpötila-antureiden tietoa oikeaa lämpötilaa korkeammaksi ja saa hissit pois käytöstä. 
-Tai sitten hissien antureiden tiedot menee ristiin eli tulee väärän hissin tietoja firman pilveen. Voisi manipuloida esim. hissin painoanturia, joka moninkertaistaa matkustajan oikean painon ja saa sen ylittämään painorajan. Voisi myös manipuloida kerrosnumeroa, jolloin hissi menee sekaisin nykyisestä kerroksesta ja päämäärästänsä. 
-Mahdollisuutena myös vakoilla hissien anturitietoja muokkaamatta niitä, jos hyökkääjä hyötyisi antureiden lähettämästä tiedosta.
-Manipuloidaan hissiä jotta päästään tiettyyn kerrokseen rakennuksessa johon ei pääse “tavalliset” ihmiset kulkemaan ns. arkaluontoiseen paikkaan.
+Tilanne: Hissiantureiden tietoja yritetään manipuloida ja hissejä hallita mielivaltaisesti etäisesti. Esim. Masiinan hisseissä on lämpötila-anturit, jos lämpötila liian kuuma, hissi otetaan pois käytöstä. Hyökkääjä manipuloi lämpötila-antureiden tietoa oikeaa lämpötilaa korkeammaksi ja saa hissit pois käytöstä.<br><br>
+Tai sitten hissien antureiden tiedot menee ristiin eli tulee väärän hissin tietoja firman pilveen. Voisi manipuloida esim. hissin painoanturia, joka moninkertaistaa matkustajan oikean painon ja saa sen ylittämään painorajan. Voisi myös manipuloida kerrosnumeroa, jolloin hissi menee sekaisin nykyisestä kerroksesta ja päämäärästänsä.<br><br> 
+Mahdollisuutena myös vakoilla hissien anturitietoja muokkaamatta niitä, jos hyökkääjä hyötyisi antureiden lähettämästä tiedosta.<br><br>
+Manipuloidaan hissiä jotta päästään tiettyyn kerrokseen rakennuksessa johon ei pääse “tavalliset” ihmiset kulkemaan ns. arkaluontoiseen paikkaan.<br><br>
 Hissit otetaan osaksi bottiverkkoa jolla voidaan suorittaa ddos palvelunestohyökkäyksiä.
 
 ### 4.1.1 Taustakertomus
