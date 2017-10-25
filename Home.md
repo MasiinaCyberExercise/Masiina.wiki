@@ -26,33 +26,33 @@ Tekniikan ala<br>
 <br>
 <br>
 
-## Contents
-### 1 Johdanto
-### 1.1 Organisaatio
-### 1.2 Tekniikka
-### 1.2.1 Konesali
-### 1.2.2 Verkko
-### 1.2.3 Toimintamalli
-### 1.2.4 Prosessit
-### 1.3 Harjoituksen toiminta-ajatus ja käytettävä harjoitusmuoto
-### 1.4 Harjoituksen tavoitteet
-### 1.5 Rajaukset
-### 1.6 Harjoituksen osallistujat ja toiminnallisuudet
-### 2 Harjoituksen suunnittelu
-### 2.1 Suunnittelun aikataulu
-### 2.2 Suunnitteluryhmän tehtävä
-### 2.3 Suunnitteluryhmän kokoonpano
-### 3 Harjoituksen ajankohta
-### 4 Harjoituksen toteutus
-### 4.1 Skenaario
-### 4.1.1 Taustakertomus
-### 4.1.2 Uhkatoimijat
-### 4.1.3 Uhkatoimijoiden toimenpiteet
-### 4.2 Pelitapahtumat
-### 4.3 Pelisyötteet
-### 5 Harjoitusympäristö
-### 6 Harjoituksen arviointi
-### 7 Harjoituksen säännöt
+### Contents
+**1 Johdanto**<br>
+**1.1 Organisaatio**<br>
+**1.2 Tekniikka**<br>
+**1.2.1 Konesali**<br>
+**1.2.2 Verkko**<br>
+**1.2.3 Toimintamalli**<br>
+**1.2.4 Prosessit**<br>
+**1.3 Harjoituksen toiminta-ajatus ja käytettävä harjoitusmuoto**<br>
+**1.4 Harjoituksen tavoitteet**<br>
+**1.5 Rajaukset**<br>
+**1.6 Harjoituksen osallistujat ja toiminnallisuudet**<br>
+**2 Harjoituksen suunnittelu**<br>
+**2.1 Suunnittelun aikataulu**<br>
+**2.2 Suunnitteluryhmän tehtävä**<br>
+**2.3 Suunnitteluryhmän kokoonpano**<br>
+**3 Harjoituksen ajankohta**<br>
+**4 Harjoituksen toteutus**<br>
+**4.1 Skenaario**<br>
+**4.1.1 Taustakertomus**<br>
+**4.1.2 Uhkatoimijat**<br>
+**4.1.3 Uhkatoimijoiden toimenpiteet**<br>
+**4.2 Pelitapahtumat**<br>
+**4.3 Pelisyötteet**<br>
+**5 Harjoitusympäristö**<br>
+**6 Harjoituksen arviointi**<br>
+**7 Harjoituksen säännöt**<br>
 <br>
 <br>
 
@@ -142,6 +142,7 @@ Suunnitteluryhmä:<br>
 <li>Mikael Romanov</li>
 <li>Niko Tamminen</li>
 </ul>
+
 ## 3 Harjoituksen ajankohta
 Harjoitus järjestetään 2018 vuoden keväällä.
 
