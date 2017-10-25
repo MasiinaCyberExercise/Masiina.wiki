@@ -91,7 +91,7 @@ Kyberturvallisuus<br>
 ## 5 Harjoituksen tekninen suunnittelu
 Harjoitusympäristöä suunniteltaessa on otettava huomioon harjoitukseen osallistujat, suunnitteluun varattu aika sekä itse resurssit harjoitusympäristön toteutukseen. Harjoitusympäristön vaatimuksista kerrotaan luvussa 4.
 ### 5.1	IP-suunnittelu
-Harjoitusympäristön IP-osoitteistus tehdään kuten oikeassa ympäristössä. Ympäristössämme IP-osoitteet ovat asetettu maakohtaisesti. Osoitteet ovat jaettu RIPE NCC IP-tietokannan perusteella eri maiden välille. Esimerkiksi 62.106.5.0 verkko on varattu suomeen tier-3 operaattorille. Ympäristössä on 5 reititintä jotka ovat jaettu maakohtaisesti.
+Harjoitusympäristön IP-osoitteistus tehdään kuten oikeassa ympäristössä. Ympäristössämme IP-osoitteet ovat asetettu maakohtaisesti. Osoitteet ovat jaettu RIPE NCC IP-tietokannan perusteella eri maiden välille. Esimerkiksi 62.106.5.0 verkko on varattu suomeen tier-3 operaattorille. Ympäristössä on 5 reititintä jotka ovat jaettu maakohtaisesti.<br><br>
 IP osoitteet otetaan 4 eri maasta jotka ovat kuvattuna topologiassamme. Alla IP-alueet eri maista mitkä valitsimme.
 <ul> <li>Suomi 62.106.4.0 - 62.106.15.255</li><li>Ruotsi 213.142.5.140 - 213.142.5.255</li><li>Venäjä 194.154.64.0 - 194.154.70.255</li><li>Puola 212.75.109.0 - 212.75.110.255</li></ul>
 Taulukossa on kuvattu reitittimien rajapintojen osoitteet sekä minne kyseinen verkko on kytketty vastakkaisessa rajapinnassa.<br>
@@ -139,8 +139,8 @@ Ympäristössämme on 19 virtuaalikonetta eri käyttöjärjestelmillä. Allaolev
 | Pfsense | Palomuuri | 1024MB | ? | ? |<br>
 
 ### 6.3 Reititys
-Ympäristön runkoverkon reititys on toteutettu Vyos virtuaalireitittimillä jotka pohjautuvat Debian linux käyttöjärjestelmään. Vyos reitittimen konfigurointi perustuu juniperin JUNOS käyttöjärjestelmään ja sen ansiosta reititin on todella helppo konfuguroida. 
-Ympäristön reititys on toteutettu OSPF(Open Shortest Path First) reitysprotokollalla joka mainostaa omat reititintä OSPF naapureillensa.
+Ympäristön runkoverkon reititys on toteutettu Vyos virtuaalireitittimillä jotka pohjautuvat Debian linux käyttöjärjestelmään. Vyos reitittimen konfigurointi perustuu juniperin JUNOS käyttöjärjestelmään ja sen ansiosta reititin on todella helppo konfuguroida.<br><br>
+Ympäristön reititys on toteutettu OSPF(Open Shortest Path First) reitysprotokollalla joka mainostaa omat reititintä OSPF naapureillensa.<br><br>
 Reititinten isäntänimet:
 <ul>
 <li>FINLAND-R1</li>
@@ -191,7 +191,7 @@ Masiinan päätoimipiste sijaitsee ympäristössämme FINLAND-R1 reitittimen tak
 ![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/looginen_masiinan_toimipiste.png)<br>Kuvio 9 Looginen kuva masiinan toimipisteestä
 
 ### 6.13.1 Palomuuri
-Yrityksen palomuuriksi valittiin pfsense joka on ilmainen ja todella monipuolinen palomuuri mistä löytyy jo valmiiksi lähes kaikki tarvittava mitä palomuurilta odottaa.
+Yrityksen palomuuriksi valittiin pfsense joka on ilmainen ja todella monipuolinen palomuuri mistä löytyy jo valmiiksi lähes kaikki tarvittava mitä palomuurilta odottaa.<br><br>
 Rajapinnassa vtnet1 on masiinan kaikki työasemat aliverkossa 192.168.1.0/24 ja vtnet2 rajapinnassa on HTTP-palvelin sekä hissienvalvontapalvelin aliverkossa 192.168.2.0/24.
 
 ![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/palomuurin_konsolin%C3%A4kym%C3%A4.png)<br>Kuvio 10 Palomuurin konsolinäkymä<br>
