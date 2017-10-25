@@ -1,7 +1,10 @@
 ![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/jamk.png)
 # Kyberharjoitussuunnitelma
 ## Masiina IoT-hissivalmistaja
-
+<br>
+<br>
+<br>
+<br>
 Niko Poutanen<br>
 Joni Korpihalkola<br>
 Joonas Mankinen<br>
@@ -10,12 +13,61 @@ Mikael Romanov<br>
 Niko Tamminen<br>
 <br>
 <br>
+<br>
+<br>
+<br>
+<br>
 Kyberharjoitussuunnitelma<br>
 Lokakuu 2017<br>
 Tekniikan ja liikenteen ala<br>
 Insinööri (AMK), Tieto-ja viestintätekniikka<br>
 Kyberturvallisuus<br>
-<br>
+<br><br><br><br><br>
+
+### Contents
+**1 Johdanto**<br>
+**2 Organisaatio**<br>
+**2.1 Alalukuja joko ei ollenkaan tai vähintään kaksi yhden pääluvun alla**<br>
+**2.1.1 Pää- ja alalukujen numeron jälkeen ei tule pistettä**<br>
+**2.1.2 Tekstin otsikoinnissa korkeintaan kolme otsikkotasoa**<br>
+**2.2 Neljännen pääluvun ensimmäinen alaluku**<br>
+**2.3 Neljännen pääluvun toinen alaluku**<br>
+**3 Harjoitusympäristö**<br>
+**4 Yleiset vaatimukset harjoitusympäristölle**<br>
+**4.1 Harjoitusympäriston pitää olla eristetty ja hallittavissa**<br>
+**4.2 Ympäristön pitää olla etäkäytettävissä**<br>
+**4.3 Ulkoverkon palveluiden pitää olla saatavilla**<br>
+**4.4 Virtualisointitekniikoiden käyttäminen**<br>
+**4.5 Verkkoliikenteen kuuntelu on mahdollista eri osissa verkkoa**<br>
+**4.6 Teknisen ympäristön pitää olla modulaarinen**<br>
+**4.7 Julkinen palveluntarjoajan runkoverkko**<br>
+**4.8 Julkiset DNS ja NTP palvelut**<br>
+**4.9 Julkinen sertifikaatti tai PKI rakenne**<br>
+**4.10 Kattava tarjonta julkisia verkkosivustoja**<br>
+**5 Harjoituksen tekninen suunnittelu**<br>
+**5.1 IP-suunnittelu**<br>
+**5.2 Harjoitusympäristön topologia**<br>
+**5.3 Verkon palvelut**<br>
+**5.3.1 DNS**<br>
+**5.3.2 NTP**<br>
+**6 Harjoitusympäristön toteutus**<br>
+**6.1 Virtuaaliympäristö**<br>
+**6.2 Virtuaalikoneet**<br>
+**6.3 Reititys**<br>
+**6.4 FINLAND-R1 Konfiguraatio**<br>
+**6.5 RUSSIA-R2 Konfiguraatio**<br>
+**6.6 POLAND-R3 Konfiguraatio**<br>
+**6.7 SWEDEN-R4 Konfiguraatio**<br>
+**6.8 FINLAND-ISP-R5 Konfiguraatio**<br>
+**6.9 DNS**<br>
+**6.10 NTP**<br>
+**6.11 Web-palvelimet**<br>
+**6.12 Tietoturva**<br>
+**6.13 Yrityksen toimipiste**<br>
+**6.13.1 Palomuuri**<br>
+**7 Viides pääluku (Johtopäätökset)**<br>
+**8 Pohdinta**<br><br>
+
 ## 1 Johdanto
 
 ## 2 Organisaatio
