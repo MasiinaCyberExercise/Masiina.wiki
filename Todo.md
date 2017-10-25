@@ -13,3 +13,5 @@
 
 - Viritellään NTP tulille
 - Reittyksen on toimittava
+
+Runkoverkon palvelun kuntoon(DNS, WWW, NTP, Email servu)
