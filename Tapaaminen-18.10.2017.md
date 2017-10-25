@@ -1,9 +1,9 @@
 Kokouspöytäkirja<br><br>
 Paikalla:<br>
-Mikael Romanov (Projektipäällikkö)(Sihteeri)
-Joni Korpihalkola<br>
-Niko Tamminen<br>
-Ville Pulkkinen
+**Mikael Romanov** (Projektipäällikkö)(Sihteeri)<br>
+**Joni Korpihalkola**<br>
+**Niko Tamminen**<br>
+**Ville Pulkkinen**<br>
 
 | Ukko | Tehtävä | Tila | Kesto | Yhteensä |
 | ---- | :-------: | :----: | :---: | :---: |
