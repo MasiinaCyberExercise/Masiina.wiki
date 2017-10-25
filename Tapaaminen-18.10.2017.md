@@ -1,4 +1,9 @@
-Konffataan
+Kokouspöytäkirja<br><br>
+Paikalla:<br>
+Mikael Romanov (Projektipäällikkö)(Sihteeri)
+Joni Korpihalkola<br>
+Niko Tamminen<br>
+Ville Pulkkinen
 
 | Ukko | Tehtävä | Tila | Kesto | Yhteensä |
 | ---- | :-------: | :----: | :---: | :---: |
