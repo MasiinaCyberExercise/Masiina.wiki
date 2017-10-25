@@ -64,6 +64,7 @@ Harjoitusympäristömme on rakennettu Oraclen Virtualbox hypervisorin päälle. 
 Kuvio 2 VirtualBox perusnäkymä
 ### 6.2 Virtuaalikoneet
 Ympäristössämme on 19 virtuaalikonetta eri käyttöjärjestelmillä. Allaolevassa taulukossa on kuvattu virtuaalikoined eri roolit sekä rautaresurssit.<br>
+
 | Virtuaalikone | Käyttö | RAM | HDD | Versio |
 | :-----------: | :-------: | :-------: | :-------: | :-------: |
 | Vyos | Reititin | 512MB | 2GB | ? |
