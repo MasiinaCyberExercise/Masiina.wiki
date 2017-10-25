@@ -43,9 +43,10 @@ Harjoitusympäristön IP-osoitteistus tehdään kuten oikeassa ympäristössä. 
 IP osoitteet otetaan 4 eri maasta jotka ovat kuvattuna topologiassamme. Alla IP-alueet eri maista mitkä valitsimme.
 <ul> <li>Suomi 62.106.4.0 - 62.106.15.255</li><li>Ruotsi 213.142.5.140 - 213.142.5.255</li><li>Venäjä 194.154.64.0 - 194.154.70.255</li><li>Puola 212.75.109.0 - 212.75.110.255</li></ul>
 Taulukossa on kuvattu reitittimien rajapintojen osoitteet sekä minne kyseinen verkko on kytketty vastakkaisessa rajapinnassa.
-### 5.2	Harjoitusympäristön topologia
+
+### 5.2 Harjoitusympäristön topologia
 Harjoitusympäristön topologia on rengasmainen(Kuvio 1) jossa kaikki reitittimet ovat kytketty renkaaksi. Rengas topologia ei ole redundanttisesti hyvä ratkaisu, sillä jos yksi reititin putoaa pois verkosta niin osa palveluista ei toimi.
-### 5.3	Verkon palvelut
+### 5.3 Verkon palvelut
 ###  5.3.1 DNS
 DNS palvelu selvittää verkko-osoitteen nimeä vastaavan IP-osoitteen ja IP-osoitetta vastaavan verkko-osoitteen nimen.
 ### 5.3.2 NTP
