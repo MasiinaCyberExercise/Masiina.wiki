@@ -129,6 +129,10 @@ Tilannekuva, alihankinta
 Tietohallinto päällikkö
 Ulkoinen viestintä
 
+| Osasto | IT-Hallinto | Valvomo | IT-yksikön johtaja | Asiakaspalvelu |
+| :----: | :---------: | :-----: | :----------------: | :------------: |
+| Rooli | Tietoturvapäällikkö | Tilannekuva, alihankinta | Tietohallinto päällikkö | Ulkoinen viestintä |
+
 ## 2 Harjoituksen suunnittelu
 ### 2.1 Suunnittelun aikataulu
 ### 2.2 Suunnitteluryhmän tehtävä
