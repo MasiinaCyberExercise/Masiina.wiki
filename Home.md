@@ -65,11 +65,11 @@ Kuvio 2 VirtualBox perusnäkymä
 ### 6.2 Virtuaalikoneet
 Ympäristössämme on 19 virtuaalikonetta eri käyttöjärjestelmillä. Allaolevassa taulukossa on kuvattu virtuaalikoined eri roolit sekä rautaresurssit.<br>
 | Virtuaalikone | Käyttö | RAM | HDD | Versio |
-| :---: | :---: | :---: | :---: | :---: |
-| Vyos | Reititin | 512MB | 2GB | |
-| Lubuntu | Työasema | 128MB | | |
-| Centos7 | HTTP/DNS | 512MB | | |
-| Pfsense | Palomuuri | 1024MB | | |<br>
+| :-----------: | :-------: | :-------: | :-------: | :-------: |
+| Vyos | Reititin | 512MB | 2GB | ? |
+| Lubuntu | Työasema | 128MB | ? | ? |
+| Centos7 | HTTP/DNS | 512MB | ? | ? |
+| Pfsense | Palomuuri | 1024MB | ? | ? |<br>
 
 ### 6.3 Reititys
 Ympäristön runkoverkon reititys on toteutettu Vyos virtuaalireitittimillä jotka pohjautuvat Debian linux käyttöjärjestelmään. Vyos reitittimen konfigurointi perustuu juniperin JUNOS käyttöjärjestelmään ja sen ansiosta reititin on todella helppo konfuguroida. 
