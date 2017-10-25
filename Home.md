@@ -74,9 +74,7 @@ NTP(Network Time Protocol) on palvelu joka tarjoaa kellonaikaa verkon yli. NTP o
 ### 6.1	Virtuaaliympäristö
 Harjoitusympäristömme on rakennettu Oraclen Virtualbox hypervisorin päälle. Virtualbox on ilmainen hypervisor joka on yksinkertainen käyttää ja soveltuu usealle eri käyttöjärjestelmälle. Virtualboxista löytyy kaikki tarvittavat peruskomponetit virtualisointiin ja ympäristön pyörittämiseen(Kuvio 2)<br>
 
-![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/vbox%20n%C3%A4kym%C3%A4.png)<br>
-
-Kuvio 2 VirtualBox perusnäkymä
+![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/vbox%20n%C3%A4kym%C3%A4.png)<br>Kuvio 2 VirtualBox perusnäkymä
 
 ### 6.2 Virtuaalikoneet
 Ympäristössämme on 19 virtuaalikonetta eri käyttöjärjestelmillä. Allaolevassa taulukossa on kuvattu virtuaalikoined eri roolit sekä rautaresurssit.<br>
@@ -103,9 +101,8 @@ Reititinten isäntänimet:
 ### 6.4 FINLAND-R1 Konfiguraatio
 Jokaiseen reitittimeen OSPF on konfiguroitu samalla tavalla mutta eri reitittimille on konfiguroitu mainostettavat verkot. Suomen reitittimelle(FINLAND-R1) on konfiguroitu mainostettavaksi verkot 62.106.5.0/24 sekä 62.106.6.0/24.
 
-![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/fin_R1_OSPF.png)<br>
+![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/fin_R1_OSPF.png)<br>Kuvio 3 R1-reitittimen OSPF konfiguraatio<br>
 
-Kuvio 3 R1-reitittimen OSPF konfiguraatio
 Reitittimen jokaiseen rajapintaan on konfiguroitu eri aliverkot(Kuvio 4). Verkon loogisesta kuvasta voidaan tarkistaa että osoitteet ja rajapinnat täsmäävät(Kuvio 5)
 
 ![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/fin_R1_rajapinnat.png)<br>Kuvio 4 FINLAND-R1 rajapinnat
@@ -145,7 +142,7 @@ Masiinan päätoimipiste sijaitsee ympäristössämme FINLAND-R1 reitittimen tak
 Yrityksen palomuuriksi valittiin pfsense joka on ilmainen ja todella monipuolinen palomuuri mistä löytyy jo valmiiksi lähes kaikki tarvittava mitä palomuurilta odottaa.
 Rajapinnassa vtnet1 on masiinan kaikki työasemat aliverkossa 192.168.1.0/24 ja vtnet2 rajapinnassa on HTTP-palvelin sekä hissienvalvontapalvelin aliverkossa 192.168.2.0/24.
 
-![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/palomuurin_konsolin%C3%A4kym%C3%A4.png)<br>Kuvio 10 Palomuurin konsolinäkymä
+![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/palomuurin_konsolin%C3%A4kym%C3%A4.png)<br>Kuvio 10 Palomuurin konsolinäkymä<br>
 
 Masiinan työasemat saavat IP-osoitteensa DHCP:ltä joka jakaa osoitteet väliltä 192.168.1.1 - 192.168.1.245(Kuvio 11) DHCP kertoo myös työasemille DNS-palvelimen osoitteen joka on runkoverkossamme osoitteessa 62.106.7.2.
 
