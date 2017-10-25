@@ -139,8 +139,6 @@ Masiinan päätoimipiste sijaitsee ympäristössämme FINLAND-R1 reitittimen tak
 
 ![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/looginen_masiinan_toimipiste.png)
 
-### 6.14
-
 ### 6.13.1 Palomuuri
 Yrityksen palomuuriksi valittiin pfsense joka on ilmainen ja todella monipuolinen palomuuri mistä löytyy jo valmiiksi lähes kaikki tarvittava mitä palomuurilta odottaa.
 Rajapinnassa vtnet1 on masiinan kaikki työasemat aliverkossa 192.168.1.0/24 ja vtnet2 rajapinnassa on HTTP-palvelin sekä hissienvalvontapalvelin aliverkossa 192.168.2.0/24.
