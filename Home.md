@@ -59,7 +59,7 @@ DNS palvelu selvittää verkko-osoitteen nimeä vastaavan IP-osoitteen ja IP-oso
 NTP(Network Time Protocol) on palvelu joka tarjoaa kellonaikaa verkon yli. NTP on kriittinen osa tietoverkkoa.
 ## 6 Harjoitusympäristön toteutus
 ### 6.1	Virtuaaliympäristö
-Harjoitusympäristömme on rakennettu Oraclen Virtualbox hypervisorin päälle. Virtualbox on ilmainen hypervisor joka on yksinkertainen käyttää ja soveltuu usealle eri käyttöjärjestelmälle. Virtualboxista löytyy kaikki tarvittavat peruskomponetit virtualisointiin ja ympäristön pyörittämiseen(Kuvio 2)
+Harjoitusympäristömme on rakennettu Oraclen Virtualbox hypervisorin päälle. Virtualbox on ilmainen hypervisor joka on yksinkertainen käyttää ja soveltuu usealle eri käyttöjärjestelmälle. Virtualboxista löytyy kaikki tarvittavat peruskomponetit virtualisointiin ja ympäristön pyörittämiseen(Kuvio 2)<br>
 ![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/vbox%20n%C3%A4kym%C3%A4.png)
 Kuvio 2 VirtualBox perusnäkymä
 ### 6.2 Virtuaalikoneet
@@ -69,7 +69,8 @@ Ympäristössämme on 19 virtuaalikonetta eri käyttöjärjestelmillä. Allaolev
 | Vyos | Reititin | 512MB | 2GB | |
 | Lubuntu | Työasema | 128MB | | |
 | Centos7 | HTTP/DNS | 512MB | | |
-| Pfsense | Palomuuri | 1024MB | | |
+| Pfsense | Palomuuri | 1024MB | | |<br>
+
 ### 6.3 Reititys
 Ympäristön runkoverkon reititys on toteutettu Vyos virtuaalireitittimillä jotka pohjautuvat Debian linux käyttöjärjestelmään. Vyos reitittimen konfigurointi perustuu juniperin JUNOS käyttöjärjestelmään ja sen ansiosta reititin on todella helppo konfuguroida. 
 Ympäristön reititys on toteutettu OSPF(Open Shortest Path First) reitysprotokollalla joka mainostaa omat reititintä OSPF naapureillensa.
