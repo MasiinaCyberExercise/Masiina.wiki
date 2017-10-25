@@ -52,7 +52,7 @@ Taulukossa on kuvattu reitittimien rajapintojen osoitteet sekä minne kyseinen v
 
 ![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/SWE_R4.PNG)
 
-![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/FIN_R5.PNG)<br>
+![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/FIN_R5.PNG)
 
 <br>
 
@@ -116,6 +116,8 @@ Venäjän reitittimelle(RUSSIA-R2) on konfiguroitu mainostettavaksi verkot
 ![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/R2_OSPF.png)
 
 ![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/R2_rajapinnat.png)
+
+![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/R2_loogiset_rajapinnat.png)
 
 ### 6.6 POLAND-R3 Konfiguraatio
 
