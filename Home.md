@@ -8,13 +8,12 @@
 <ul>Mikael Romanov</ul>
 <ul>Niko Tamminen</ul>
 
-<ul>
-Kyberharjoitussuunnitelma
-Lokakuu 2017
-Tekniikan ja liikenteen ala
-Insinööri (AMK), Tieto-ja viestintätekniikka
-Kyberturvallisuus
-</ul>
+
+<ul>Kyberharjoitussuunnitelma</ul>
+<ul>Lokakuu 2017</ul>
+<ul>Tekniikan ja liikenteen ala</ul>
+<ul>Insinööri (AMK), Tieto-ja viestintätekniikka</ul>
+<ul>Kyberturvallisuus</ul>
 
 ## 1 Johdanto
 
