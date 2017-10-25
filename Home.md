@@ -59,7 +59,7 @@ Taulukossa on kuvattu reitittimien rajapintojen osoitteet sekä minne kyseinen v
 ### 5.2 Harjoitusympäristön topologia
 Harjoitusympäristön topologia on rengasmainen(Kuvio 1) jossa kaikki reitittimet ovat kytketty renkaaksi. Rengas topologia ei ole redundanttisesti hyvä ratkaisu, sillä jos yksi reititin putoaa pois verkosta niin osa palveluista ei toimi.
 
-![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/topologia.png)
+![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/topologia.png)<br>Kuvio 1 Verkon topologia
 
 ### 5.3 Verkon palvelut
 
@@ -74,7 +74,7 @@ NTP(Network Time Protocol) on palvelu joka tarjoaa kellonaikaa verkon yli. NTP o
 ### 6.1	Virtuaaliympäristö
 Harjoitusympäristömme on rakennettu Oraclen Virtualbox hypervisorin päälle. Virtualbox on ilmainen hypervisor joka on yksinkertainen käyttää ja soveltuu usealle eri käyttöjärjestelmälle. Virtualboxista löytyy kaikki tarvittavat peruskomponetit virtualisointiin ja ympäristön pyörittämiseen(Kuvio 2)<br>
 
-![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/vbox%20n%C3%A4kym%C3%A4.png)
+![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/vbox%20n%C3%A4kym%C3%A4.png)<br>
 
 Kuvio 2 VirtualBox perusnäkymä
 
@@ -102,22 +102,24 @@ Reititinten isäntänimet:
 
 ### 6.4 FINLAND-R1 Konfiguraatio
 Jokaiseen reitittimeen OSPF on konfiguroitu samalla tavalla mutta eri reitittimille on konfiguroitu mainostettavat verkot. Suomen reitittimelle(FINLAND-R1) on konfiguroitu mainostettavaksi verkot 62.106.5.0/24 sekä 62.106.6.0/24.
-![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/fin_R1_OSPF.png)
+
+![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/fin_R1_OSPF.png)<br>
+
 Kuvio 3 R1-reitittimen OSPF konfiguraatio
 Reitittimen jokaiseen rajapintaan on konfiguroitu eri aliverkot(Kuvio 4). Verkon loogisesta kuvasta voidaan tarkistaa että osoitteet ja rajapinnat täsmäävät(Kuvio 5)
 
-![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/fin_R1_rajapinnat.png)
+![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/fin_R1_rajapinnat.png)<br>Kuvio 4 FINLAND-R1 rajapinnat
 
-![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/loogiset_rajapinnat.png)
+![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/loogiset_rajapinnat.png)<br>Kuvio 5 Loogiset rajapinnat
 
 ### 6.5	RUSSIA-R2 Konfiguraatio
 Venäjän reitittimelle(RUSSIA-R2) on konfiguroitu mainostettavaksi verkot 
 
-![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/R2_OSPF.png)
+![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/R2_OSPF.png)<br>Kuvio 6 R2-reitittimen OSPF konfiguraatio
 
-![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/R2_rajapinnat.png)
+![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/R2_rajapinnat.png)<br>Kuvio 7 RUSSIA-R2 rajapinnat
 
-![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/R2_loogiset_rajapinnat.png)
+![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/R2_loogiset_rajapinnat.png)<br>Kuvio 8 RUSSIA-R2 Loogiset rajapinnat
 
 ### 6.6 POLAND-R3 Konfiguraatio
 
@@ -137,17 +139,17 @@ FINLAND-ISP-R5 on ympäristössämme operaattori joka tarjoaa DNS, NTP, DHCP sek
 ### 6.13 Yrityksen toimipiste
 Masiinan päätoimipiste sijaitsee ympäristössämme FINLAND-R1 reitittimen takana osoitteessa 62.106.4.2/24. Yrityksellä on oma palomuuri, http-palvelin sekä hissien valvontaan tarkoitettu palvelin jota verkonvalvonta seuraa(Kuvio 9)
 
-![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/looginen_masiinan_toimipiste.png)
+![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/looginen_masiinan_toimipiste.png)<br>Kuvio 9 Looginen kuva masiinan toimipisteestä
 
 ### 6.13.1 Palomuuri
 Yrityksen palomuuriksi valittiin pfsense joka on ilmainen ja todella monipuolinen palomuuri mistä löytyy jo valmiiksi lähes kaikki tarvittava mitä palomuurilta odottaa.
 Rajapinnassa vtnet1 on masiinan kaikki työasemat aliverkossa 192.168.1.0/24 ja vtnet2 rajapinnassa on HTTP-palvelin sekä hissienvalvontapalvelin aliverkossa 192.168.2.0/24.
 
-![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/palomuurin_konsolin%C3%A4kym%C3%A4.png)
+![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/palomuurin_konsolin%C3%A4kym%C3%A4.png)<br>Kuvio 10 Palomuurin konsolinäkymä
 
 Masiinan työasemat saavat IP-osoitteensa DHCP:ltä joka jakaa osoitteet väliltä 192.168.1.1 - 192.168.1.245(Kuvio 11) DHCP kertoo myös työasemille DNS-palvelimen osoitteen joka on runkoverkossamme osoitteessa 62.106.7.2.
 
-![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/masiina_lan_dhcp.png)
+![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/masiina_lan_dhcp.png)<br>Kuvio 11 Masiina LAN DHCP-konfiguraatio
 
 ## 7 Viides pääluku (Johtopäätökset)
 Duis a quam non neque lobortis malesuada. Praesent euismod. Donec nulla augue, venenatis scelerisque, dapibus a, consequat at, leo. P
