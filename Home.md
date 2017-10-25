@@ -54,10 +54,9 @@ NTP(Network Time Protocol) on palvelu joka tarjoaa kellonaikaa verkon yli. NTP o
 ### 6.1	Virtuaaliympäristö
 Harjoitusympäristömme on rakennettu Oraclen Virtualbox hypervisorin päälle. Virtualbox on ilmainen hypervisor joka on yksinkertainen käyttää ja soveltuu usealle eri käyttöjärjestelmälle. Virtualboxista löytyy kaikki tarvittavat peruskomponetit virtualisointiin ja ympäristön pyörittämiseen(Kuvio 2)
 ### 6.2 Virtuaalikoneet
-Ympäristössämme on 19 virtuaalikonetta eri käyttöjärjestelmillä. Allaolevassa taulukossa on kuvattu virtuaalikoined eri roolit sekä rautaresurssit.
-
+Ympäristössämme on 19 virtuaalikonetta eri käyttöjärjestelmillä. Allaolevassa taulukossa on kuvattu virtuaalikoined eri roolit sekä rautaresurssit.<br>
 | Virtuaalikone | Käyttö | RAM | HDD | Versio |
-| :---: | :---: | :---: | :---: |
+| :---: | :---: | :---: | :---: | :---: |
 | Vyos | Reititin | 512MB | 2GB | |
 | Lubuntu | Työasema | 128MB | | |
 | Centos7 | HTTP/DNS | 512MB | | |
