@@ -42,7 +42,7 @@ Harjoitusympäristöä suunniteltaessa on otettava huomioon harjoitukseen osalli
 Harjoitusympäristön IP-osoitteistus tehdään kuten oikeassa ympäristössä. Ympäristössämme IP-osoitteet ovat asetettu maakohtaisesti. Osoitteet ovat jaettu RIPE NCC IP-tietokannan perusteella eri maiden välille. Esimerkiksi 62.106.5.0 verkko on varattu suomeen tier-3 operaattorille. Ympäristössä on 5 reititintä jotka ovat jaettu maakohtaisesti.
 IP osoitteet otetaan 4 eri maasta jotka ovat kuvattuna topologiassamme. Alla IP-alueet eri maista mitkä valitsimme.
 <ul> <li>Suomi 62.106.4.0 - 62.106.15.255</li><li>Ruotsi 213.142.5.140 - 213.142.5.255</li><li>Venäjä 194.154.64.0 - 194.154.70.255</li><li>Puola 212.75.109.0 - 212.75.110.255</li></ul>
-Taulukossa on kuvattu reitittimien rajapintojen osoitteet sekä minne kyseinen verkko on kytketty vastakkaisessa rajapinnassa.
+Taulukossa on kuvattu reitittimien rajapintojen osoitteet sekä minne kyseinen verkko on kytketty vastakkaisessa rajapinnassa.<br>
 ![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/FIN_R1.PNG)
 ![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/RUS_R2.PNG)
 ![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/word%20document/POL_R3.PNG)
