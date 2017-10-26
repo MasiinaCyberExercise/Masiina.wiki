@@ -1,14 +1,36 @@
+### SWEDEN
+
 | GROUP | MACHINE | PORT |
 | :---: | :-----: | :---: |
 | SWEDEN | SWEDEN | 3400 |
-| RUSSIA | RUSSIA | 3401 |
-| FINLAND | Lubuntu | 3391 |
-| FINLAND | Pfsense_32bit | 3392 |
-| FINLAND | HHTP | 3393 |
-| FINLAND | FINLAND | 3394 |
-| POLAND | POLAND | 3395 |
-| FINLAND-ISP | ISP-HOSTING | 3396 |
-| FINLAND-ISP | ISP-WS | 3397 |
-| FINLAND-ISP | FINLAND-ISP | 3398 |
-| FINLAND-ISP | DNS | 3399 |
-| FINLAND-ISP | NTP | 3402 |
+
+### RUSSIA
+
+| MACHINE | PORT |
+| :-----: | :---: |
+| RUSSIA | 3401 |
+
+### FINLAND
+
+| MACHINE | PORT |
+| :-----: | :---: |
+| Lubuntu | 3391 |
+| Pfsense_32bit | 3392 |
+| HHTP | 3393 |
+| FINLAND | 3394 |
+
+### POLAND
+
+| MACHINE | PORT |
+| :-----: | :---: |
+| POLAND | 3395 |
+
+### FINLAND-ISP
+
+| MACHINE | PORT |
+| :-----: | :---: |
+| ISP-HOSTING | 3396 |
+| ISP-WS | 3397 |
+| FINLAND-ISP | 3398 |
+| DNS | 3399 |
+| NTP | 3402 |
