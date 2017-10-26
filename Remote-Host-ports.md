@@ -16,7 +16,7 @@
 | :-----: | :---: |
 | Lubuntu | 3391 |
 | Pfsense_32bit | 3392 |
-| HHTP | 3393 |
+| HTTP | 3393 |
 | FINLAND | 3394 |
 
 ### POLAND
