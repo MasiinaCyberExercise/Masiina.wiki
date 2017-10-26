@@ -1,8 +1,8 @@
 ### SWEDEN
 
-| GROUP | MACHINE | PORT |
-| :---: | :-----: | :---: |
-| SWEDEN | SWEDEN | 3400 |
+| MACHINE | PORT |
+| :-----: | :---: |
+| SWEDEN | 3400 |
 
 ### RUSSIA
 
