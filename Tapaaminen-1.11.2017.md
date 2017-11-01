@@ -1,6 +1,6 @@
 Paikalla kaikki 10.30 - 18.00
 
-Gnu social + wordpress valmiiksi
-palveluiden viilaamista
-topologia kuvien piirämistä
+Gnu social + wordpress valmiiksi,
+palveluiden viilaamista,
+topologia kuvien piirtämistä,
 Dokumentointi
