@@ -1,0 +1,1 @@
+Tapaaminen 11.30-14.30 kaikki conffausta sekä yleistä hommaa
