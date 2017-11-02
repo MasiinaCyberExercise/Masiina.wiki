@@ -17,7 +17,7 @@
 
 | MACHINE | PORT |
 | :-----: | :---: |
-| Lubuntu | 3396 |
+| Masiina-WS | 3396 |
 | Pfsense_32bit | 3397 |
 | HTTP | 3398 |
 | FINLAND | 3399 |
