@@ -9,35 +9,35 @@
 
 | MACHINE | PORT |
 | :-----: | :---: |
-| RUSSIA | 3392 |
-| RUSSIA MASIINA ELEVATOR | 3393 |
-| ATTACKER | 3394 |
+| RUSSIA | 3393 |
+| RUSSIA MASIINA ELEVATOR | 3394 |
+| ATTACKER | 3395 |
 
 ### FINLAND
 
 | MACHINE | PORT |
 | :-----: | :---: |
-| Lubuntu | 3395 |
-| Pfsense_32bit | 3396 |
-| HTTP | 3397 |
-| FINLAND | 3398 |
-| FINLAND MASIINA ELEVATOR | 3399 |
+| Lubuntu | 3396 |
+| Pfsense_32bit | 3397 |
+| HTTP | 3398 |
+| FINLAND | 3399 |
+| FINLAND MASIINA ELEVATOR | 3400 |
 
 ### POLAND
 
 | MACHINE | PORT |
 | :-----: | :---: |
-| POLAND | 3400 |
-| POLAND MASIINA ELEVATOR | 3401 |
+| POLAND | 3401 |
+| POLAND MASIINA ELEVATOR | 3402 |
 
 
 ### FINLAND-ISP
 
 | MACHINE | PORT |
 | :-----: | :---: |
-| ISP-HOSTING | 3402 |
-| ISP-WS | 3403 |
-| FINLAND-ISP | 3404 |
-| DNS | 3405 |
-| NTP | 3406 |
-| Centos7 | 3407 |
+| ISP-HOSTING | 3403 |
+| ISP-WS | 3404 |
+| FINLAND-ISP | 3405 |
+| DNS | 3406 |
+| NTP | 3407 |
+| Centos7 | 3408 |
