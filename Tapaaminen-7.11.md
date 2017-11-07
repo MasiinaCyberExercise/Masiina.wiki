@@ -6,3 +6,5 @@ Paikalla: Kaikki
 * Tvitter tili kirjoittaa, että jännää dataa liikkuu hisseistä
 
 ## Miten blue tiimi vastaa
+
+## Syötteet
