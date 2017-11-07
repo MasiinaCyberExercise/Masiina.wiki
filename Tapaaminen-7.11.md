@@ -3,10 +3,12 @@ Paikalla: Kaikki
 ## Red Team kampanjan määrittely
 * Skannaus
 * Hissin ARP-spoofaus
-* Tvitter tili kirjoittaa, että jännää dataa liikkuu hisseistä
 * Rogue laitteen kytkeminen yrityksen sisäverkkoon
 
 ## Miten blue tiimi vastaa
+* Ei huomaa skannausta
+* ARP-spooffauksesta ilmoitetaan tvitteriin, että hissien dataa vuotaa.
+* Blue tiimin pitäisi huomata itse, jos ei niin laitetaan tvitteriin kuva huppupäisestä hakkerista ja "@masiina"
 
 ## Syötteet
 
