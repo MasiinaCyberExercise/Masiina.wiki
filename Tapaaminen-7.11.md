@@ -1,0 +1,1 @@
+Paikalla: Kaikki
