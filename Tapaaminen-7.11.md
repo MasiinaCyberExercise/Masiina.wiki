@@ -9,6 +9,13 @@ Paikalla: Kaikki
 
 ## Syötteet
 
+### Venäjän verkon hissin skannaus
+
+![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/screenshots/Skannaus.png)
+![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/screenshots/Skannaus2.png)
+![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/screenshots/Skannaus3.png)
+![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/screenshots/Skannaus4.png)
+
 ### ARP-spoof
 
 ![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/screenshots/ARPSpoof.png?raw=true)
