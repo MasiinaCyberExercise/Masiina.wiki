@@ -4,6 +4,7 @@ Paikalla: Kaikki
 * Skannaus
 * Hissin ARP-spoofaus
 * Tvitter tili kirjoittaa, että jännää dataa liikkuu hisseistä
+* Rogue laitteen kytkeminen yrityksen sisäverkkoon
 
 ## Miten blue tiimi vastaa
 
