@@ -17,7 +17,7 @@ Ideoita:
 
 ## Syötteet
 
-Dokumenttiin lisätty tapahtuma aikataulu, jossa on BT
+Dokumenttiin lisätty tapahtuma aikataulu, jossa on valkosen, punasen ja sinisen tiimin toiminnot ja odotetut reaktiot/tavoitteet
 ### Venäjän verkon hissin skannaus
 
 Verkkoskannaus on ensimmäinen vaihe, kun yritetään etsiä mahdollisia hyökkäyksen kohteita. Route komennolla voidaan nähdä, että kaikki paketit hyökkääjältä menevät verkkoon 194.154.65.0. Voimme aloittaa skannaamisen tästä verkosta.
