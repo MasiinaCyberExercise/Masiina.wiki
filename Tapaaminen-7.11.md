@@ -8,3 +8,10 @@ Paikalla: Kaikki
 ## Miten blue tiimi vastaa
 
 ## Syötteet
+
+### ARP-spoof
+
+![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/screenshots/ARPSpoof.png?raw=true)
+![](https://raw.githubusercontent.com/MasiinaCyberExercise/Masiina/master/screenshots/ARPSpoof2.png)
+![](https://raw.githubusercontent.com/MasiinaCyberExercise/Masiina/master/screenshots/ARPSpoof3.png)
+
