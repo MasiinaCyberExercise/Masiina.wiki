@@ -2,7 +2,10 @@ Paikalla: Kaikki
 
 ## Red Team kampanjan määrittely
 * Skannaus
-* Hissin ARP-spoofaus
+* Hissin ARP-spoofaus, hissin dataa haltuun
+* Masiinan toimipisteen skannaus
+* Tvitter tili kirjoittaa, että jännää dataa liikkuu hisseistä
+* Hissipalvelimen dossaus, ettei data kulje Valvomoon asti
 * Rogue laitteen kytkeminen yrityksen sisäverkkoon
 
 ## Miten blue tiimi vastaa
