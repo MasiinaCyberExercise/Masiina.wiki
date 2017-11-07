@@ -11,9 +11,20 @@ Paikalla: Kaikki
 
 ### Venäjän verkon hissin skannaus
 
+Verkkoskannaus on ensimmäinen vaihe, kun yritetään etsiä mahdollisia hyökkäyksen kohteita. Route komennolla voidaan nähdä, että kaikki paketit hyökkääjältä menevät verkkoon 194.154.65.0. Voimme aloittaa skannaamisen tästä verkosta.
+
 ![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/screenshots/Skannaus.png)
+
+Ensimmäinen yksinkertainen skannaus voidaan suorittaa netdiscover työkalulla, joka löytyy Kali Linuxista valmiiksi asennettuna.
+
 ![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/screenshots/Skannaus2.png)
+
+Samasta verkosta löytyi kaksi hostia, joista toinen on yhdyskäytävä hyökkääjälle. Voimme nyt suorittaa tarkempia skannauksia koneelle, jonka IP-osoite on 194.154.65.11.
+
 ![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/screenshots/Skannaus3.png)
+
+Nmap työkalulla voimme skannata kohteesta avonaisia portteja, käyttöjärjestelmää, sekä palveluita joita kohde mahdollisesti tarjoaa. Skannauksen tulosteesta voimme nähdä että käyttöjärjestelmänä on Linux ja avoimia portteja on 22/tcp jossa on koneen SSH-palvelu.
+
 ![](https://github.com/MasiinaCyberExercise/Masiina/blob/master/screenshots/Skannaus4.png)
 
 ### ARP-spoof
