@@ -1,4 +1,4 @@
-Paikalla Joonas,Ville, Mikale
+Paikalla Joonas,Ville, Mikael
 
 Joonas 0900-14:10
 Ville 10:00-15:33
