@@ -1,6 +1,7 @@
 Paikalla: Kaikki
 
 ## Red Team kampanjan määrittely
+Ideoita:
 * Skannaus
 * Hissin ARP-spoofaus, hissin dataa haltuun
 * Masiinan toimipisteen skannaus
@@ -9,12 +10,14 @@ Paikalla: Kaikki
 * Rogue laitteen kytkeminen yrityksen sisäverkkoon
 
 ## Miten blue tiimi vastaa
+Ideoita:
 * Ei huomaa skannausta
 * ARP-spooffauksesta ilmoitetaan tvitteriin, että hissien dataa vuotaa.
 * Blue tiimin pitäisi huomata itse, jos ei niin laitetaan tvitteriin kuva huppupäisestä hakkerista ja "@masiina"
 
 ## Syötteet
 
+Dokumenttiin lisätty tapahtuma aikataulu, jossa on BT
 ### Venäjän verkon hissin skannaus
 
 Verkkoskannaus on ensimmäinen vaihe, kun yritetään etsiä mahdollisia hyökkäyksen kohteita. Route komennolla voidaan nähdä, että kaikki paketit hyökkääjältä menevät verkkoon 194.154.65.0. Voimme aloittaa skannaamisen tästä verkosta.
