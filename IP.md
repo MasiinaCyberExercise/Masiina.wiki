@@ -1,6 +1,6 @@
 | Virtuaalikone | Käyttö | IP-osoite | Ryhmä | Tunnus | Salasana | Running |
 | ---- | :-------: | :----: | :----: | :---: | :----: | :----: |
-| Sweden Elevator 1 | Lubuntu | <del>212.75.110.12 | EI | lubuntu | root66 | python script |
+| Sweden Elevator 1 | Lubuntu | <strike>212.75.110.12 | EI | lubuntu | root66 | python script |
 | Sweden Elevator 2 | Lubuntu | <del>212.75.110.10 | EI | lubuntu | root66 | python script |
 | Sweden Vyos | VYOS | - | WHITE TEAM ONLY | vyos | vyos | OSPF,DHCP |
 | Russia Elevator 1 | Lubuntu | <del>192.154.65.11 | EI | lubuntu | root66 | python script |
