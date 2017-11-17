@@ -1,5 +1,3 @@
-TODO: JOS Sahka hyväksyy suunnitelman niin mietitään verkon reititystä(OSPF?)
-
 ## Verkon palvelut
 
 Harjoitusympäristöön rakennetaan seuraavat palvelut CentOS 7 virtuaalikoneeseen.
