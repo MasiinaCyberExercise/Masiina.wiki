@@ -7,6 +7,6 @@
 <li>Githubin siivoaminen</li>
 </ul>
 
-Niko P + 4h <br>
+Niko P +4h <br>
 Joni, Vartiomies, Ville, Joonas +7h <br> 
-Mikael + 8h
+Mikael +8h
