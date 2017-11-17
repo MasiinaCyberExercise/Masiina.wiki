@@ -5,4 +5,5 @@
 <li>Blue team perehdytys</li>
 <li>Uusien scriptien teko</li>
 </ul>
-12h kaikille
+<br><br>
++12h kaikille
