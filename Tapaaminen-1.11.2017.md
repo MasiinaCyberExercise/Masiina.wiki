@@ -4,3 +4,5 @@ Gnu social + wordpress valmiiksi,
 palveluiden viilaamista,
 topologia kuvien piirtämistä,
 Dokumentointi
+<br>
++2h  Ville ja Mikael
