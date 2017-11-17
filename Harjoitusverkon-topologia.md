@@ -72,14 +72,15 @@ Topologia voidaan kuvata seuraavalla tavalla.
 
 | Virtuaalikone | Määrä | Palvelut |
 | -------------  | ----- | ---------| 
-| Centos 7 | --|  DHCP, DNS, HTTP | 
-| Vyos | -- | Core routers | 
-| Pfsense | -- | Customer firewalls | 
-| Lubuntu | --  | Client 1, Client 2 | 
+| Centos 7 | 4|  DHCP, DNS, HTTP | 
+| Vyos | 5 | Core routers | 
+| Pfsense | 1 | Customer firewalls | 
+| Lubuntu | 12  | Client 1, Client 2 | 
+| Ubuntu | 1 | Slack Channel |
+| Kali | 2 | Hacker group |
 
 ## Rautaresurssit
 
-yhteensä 6400MB 
 
 | Käyttöjärjestelmä | Muistivaatimus MB | HDD Vaatimus MB | Määrä | Yhteensä RAM |
 |-------------------|----------------|--------------|-------------|----------| 
@@ -94,15 +95,21 @@ yhteensä 6400MB
 Vyos reititin 5 Kpl 
 - muistivaatimus 256MB
 
-Lubuntu työpöytä
+Lubuntu työpöytä 4 Kpl
 - muistivaatimus 512MB
 
 Hissit Lubuntu 8 Kpl
 - muistivaatimus 128MB
 
-Palomuuri Pfsense
+Palomuuri Pfsense 1 Kpl
 - muistivaatimus 512MB
 - 2GB
+
+Slack Ubuntu 1 Kpl
+- muistivaatimus 1024
+
+Hyökkääjät Kali 2 Kpl
+- muistivaatimus 2048
 
 Centos 7 Julkiset palvelut DNS/DHCP/HTTP/NTP + Masiina HTTP + Masiina SNMP 6Kpl
 - muistivaatimus 512MB 
