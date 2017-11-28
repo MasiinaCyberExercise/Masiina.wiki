@@ -3,4 +3,4 @@
 * <del>suunnittelijoiden roolit harjotuksessa, eli kuka puhuu red tiimille jne</del>
 * <del>pelin läpipeluu</del>
 * <del>tikettijärjestelmää ja tvitteriin tilit pelaajille</del>
-* traffic generator: https://help.ubuntu.com/community/Netsniff-NG
+* <del>traffic generator: https://help.ubuntu.com/community/Netsniff-NG</del>
