@@ -6,3 +6,5 @@
         This browser does not support PDFs. Please download the PDF to view it: <a href="https://github.com/MasiinaCyberExercise/Masiina/blob/master/Documents/R2_Kyberharjoitus_ajankohtainen.pdf/the.pdf">Download PDF</a>.</p>
     </embed>
 </object>
+
+[embed]https://github.com/MasiinaCyberExercise/Masiina/blob/master/Documents/R2_Kyberharjoitus_ajankohtainen.pdf[/embed]
