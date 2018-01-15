@@ -9,4 +9,4 @@
 
 <br>
 
-[embed]https://github.com/MasiinaCyberExercise/Masiina/blob/master/Documents/R2_Kyberharjoitus_ajankohtainen.pdf[/embed]
+[embed](https://github.com/MasiinaCyberExercise/Masiina/blob/master/Documents/R2_Kyberharjoitus_ajankohtainen.pdf)[/embed]
