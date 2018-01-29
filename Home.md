@@ -1,3 +1,5 @@
+[Project Induction](https://github.com/MasiinaCyberExercise/Masiina/blob/master/Documents/Perehdytt%C3%A4mismateriaali_Masiina.pdf "Documentation")
+
 [Project Presentation](https://github.com/MasiinaCyberExercise/Masiina/blob/master/Documents/R2_Kyberharjoitus_ajankohtainen.pdf "Documentation")
 
 
